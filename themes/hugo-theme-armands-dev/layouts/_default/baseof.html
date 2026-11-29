@@ -5,14 +5,14 @@
 </head>
 <body class="page-portfolio">
   <a class="skip-link" href="#site-main">{{ i18n "ui.skipToContent" | default "Skip to main content" }}</a>
-  {{ partial "nav.html" . }}
+  {{ partial "armands-ui/nav.html" . }}
   <main class="site-main" id="site-main">
     <div class="wrap">
       {{ block "main" . }}{{ end }}
-      {{ partial "social.html" . }}
+      {{ partial "armands-ui/social.html" . }}
     </div>
   </main>
-  {{ partial "footer.html" . }}
+  {{ partial "armands-ui/footer.html" . }}
   {{ block "scripts" . }}{{ end }}
 <script src="{{ "assets/scripts/to-top.js" | relURL }}" defer></script>
 </body>
