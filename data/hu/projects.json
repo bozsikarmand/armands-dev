@@ -2,7 +2,7 @@
   {
     "id": "kesesfigyelo-v3",
     "title": "Késésfigyelő v3",
-    "summary": "Budapesti közösségi közlekedés valós idejű késésfigyelője: GTFS-RT feedek percenkénti gyűjtése a Cloudflare free tieren — Workers, D1, KV, R2, nulla fenntartási költség.",
+    "summary": "Budapesti közösségi közlekedés valós idejű késésfigyelője: GTFS-RT feedek percenkénti gyűjtése a Cloudflare free tieren, Workers, D1, KV, R2, nulla fenntartási költség.",
     "tags": [
       "GTFS-RT",
       "Cloudflare Workers",
@@ -22,7 +22,7 @@
   {
     "id": "bar-project",
     "title": "Bar Project",
-    "summary": "Interaktív 3D bár-vizualizáció számítógépes grafika kurzusra — WebGL, saját shaderek és procedurális geometria.",
+    "summary": "Interaktív 3D bár-vizualizáció számítógépes grafika kurzusra: WebGL, saját shaderek és procedurális geometria.",
     "tags": [
       "WebGL",
       "Three.js",
@@ -40,7 +40,7 @@
   {
     "id": "personal-sites",
     "title": "Személyes oldal-rendszer",
-    "summary": "armands.blog · armands.cv · armands.site — három Hugo-oldal egységes Monokai dizájnrendszerrel, egységes CV-adatforrással, CI-vel épített PDF-ekkel és közös kapcsolati csővezetékkel (Cloudflare Worker + Zoho Mail + Turnstile).",
+    "summary": "armands.blog · armands.cv · armands.site: három Hugo-oldal egységes Monokai dizájnrendszerrel, egységes CV-adatforrással, CI-vel épített PDF-ekkel és közös kapcsolati csővezetékkel (Cloudflare Worker + Zoho Mail + Turnstile).",
     "tags": [
       "Hugo",
       "Cloudflare Workers",
@@ -93,7 +93,7 @@
   {
     "id": "homelab-k3s",
     "title": "Homelab Kubernetes cluster",
-    "summary": "Saját üzemeltetésű k3s klaszter GitOps folyamatos szállítással — minden szolgáltatás Gitben deklarálva, Argo CD automatikusan telepíti.",
+    "summary": "Saját üzemeltetésű k3s klaszter GitOps folyamatos szállítással: minden szolgáltatás Gitben deklarálva, Argo CD automatikusan telepíti.",
     "tags": [
       "k3s",
       "Kubernetes",
@@ -112,7 +112,7 @@
   {
     "id": "selfhosted-gitlab",
     "title": "Saját üzemeltetésű GitLab",
-    "summary": "Privát GitLab-példány a család repóival, CI-runner-ekkel és container registry-vel — függetlenül a külső SaaS-októl.",
+    "summary": "Privát GitLab-példány a család repóival, CI-runner-ekkel és container registry-vel: függetlenül a külső SaaS-októl.",
     "tags": [
       "GitLab",
       "CI/CD",
@@ -130,7 +130,7 @@
   {
     "id": "cloudflare-tunnels",
     "title": "Cloudflare Tunnel ingress",
-    "summary": "A homelab összes szolgáltatása Cloudflare Tunnellen keresztül érhető el biztonságosan — nyitott portok és publikus IP-k nélkül, Access-szabályozással.",
+    "summary": "A homelab összes szolgáltatása Cloudflare Tunnellen keresztül érhető el biztonságosan: nyitott portok és publikus IP-k nélkül, Access-szabályozással.",
     "tags": [
       "Cloudflare",
       "Zero Trust",

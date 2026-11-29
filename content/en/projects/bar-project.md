@@ -7,14 +7,14 @@ An interactive 3D bar visualisation I built for a university computer graphics c
 
 ## What it does
 
-The scene renders a stylised bar environment in the browser: procedural geometry, custom GLSL shaders for lighting and materials, and orbit-style camera controls. Everything is generated in code — no downloaded models.
+The scene renders a stylised bar environment in the browser: procedural geometry, custom GLSL shaders for lighting and materials, and orbit-style camera controls. Everything is generated in code, with no downloaded models.
 
 ## Tech stack
 
 - **Three.js** for scene graph, camera and loaders
 - **Custom GLSL shaders** for the lighting model and surface effects
-- **Procedural geometry** — furniture, glasses and bottles generated from parameters
-- Pure static hosting — runs entirely client-side
+- **Procedural geometry**: furniture, glasses and bottles generated from parameters
+- Pure static hosting: runs entirely client-side
 
 ## What I learned
 

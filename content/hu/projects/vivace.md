@@ -4,7 +4,7 @@ type: projects
 url: /hu/projects/vivace/
 ---
 Single-tenant, config-as-code státuszoldal. Egy `status.yml`, egy SQLite
-adatbázis, egy statikus frontend — fiókok, admin felület és build
+adatbázis, egy statikus frontend. Fiókok, admin felület és build
 keretrendszer nélkül. **Cloudflare Workeren** fut (cron + D1), vagy sima
 **Node.js-en** (beépített scheduler + `node:sqlite`): ugyanaz a
 platformfüggetlen mag, két vékony adapterrel.
@@ -41,24 +41,24 @@ incidents/*.md ─build▶ src/generated/incidents.js
               /api/status ──▶ web/ (statikus, tematizálható)
 ```
 
-- **Ellenőrzés** — HTTP(S) státusz + opcionális body-részlet, timeout, szolgáltatásonkénti intervallum (1/5/15 perc)
-- **Előzmények** — napi üzemidő-sávok 90 napra, aktuális állapot, válaszidő
-- **Két checker-mód** — a platform saját ütemezéssel mér, *vagy* független rendszer tolja be az eredményeket `POST /api/ingest`-tel bearer tokennel
-- **i18n** — angol és magyar felületi szövegek
-- **Apró lábnyom** — az egyetlen függőség a `yaml` (build lépés); Node 22+ a beépített SQLite-ot használja, így `npm install && npm start` Docker nélküli self-hostot is ad
+- **Ellenőrzés**: HTTP(S) státusz + opcionális body-részlet, timeout, szolgáltatásonkénti intervallum (1/5/15 perc)
+- **Előzmények**: napi üzemidő-sávok 90 napra, aktuális állapot, válaszidő
+- **Két checker-mód**: a platform saját ütemezéssel mér, *vagy* független rendszer tolja be az eredményeket `POST /api/ingest`-tel bearer tokennel
+- **i18n**: angol és magyar felületi szövegek
+- **Apró lábnyom**: az egyetlen függőség a `yaml` (build lépés); Node 22+ a beépített SQLite-ot használja, így `npm install && npm start` Docker nélküli self-hostot is ad
 
 ## A mérés szándékosan független
 
 Az armands-ökoszisztéma élő telepítése (`status.armands.dev`) szándékosan
 ingest-módot használ: egy ütemezett GitLab CI job méri kívülről az összes
-oldalt, és tolja be az eredményeket D1-be. A státuszoldal sosem magát méri —
+oldalt, és tolja be az eredményeket D1-be. A státuszoldal sosem magát méri:
 megjelenítés és mérés külön infrastruktúrán fut, így egy elakadt Cloudflare
 cron nem tudja csendben lefagyasztani egy zöld dashboardot.
 
 ## Úgy tesztelve, ahogy kell
 
-A maglogikát `node:test` suite fedi le — konfiguráció-feldolgozás, checker,
-statisztika-aggregálás, incidenskezelés és mindkét storage-backend —, mert
+A maglogikát `node:test` suite fedi le: konfiguráció-feldolgozás, checker,
+statisztika-aggregálás, incidenskezelés és mindkét storage-backend, mert
 egy hazudó státuszoldal rosszabb, mint a semmi.
 
 ## Élőben

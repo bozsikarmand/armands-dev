@@ -1,5 +1,5 @@
 baseURL = "https://armands.dev/"
-title = "Armand Viktor Bozsik — Projects"
+title = "Armand Viktor Bozsik · Projects"
 theme = ["hugo-theme-armands-dev"]
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
@@ -16,17 +16,9 @@ disableKinds = ["taxonomy", "term", "RSS"]
     isPlainText = true
 
 [params]
-  description = "Projects and homelab of Armand Viktor Bozsik — software developer."
+  description = "Projects and homelab of Armand Viktor Bozsik, software developer."
 
 [module]
-  [[module.mounts]]
-    source = "content/en"
-    target = "content"
-    lang = "en"
-  [[module.mounts]]
-    source = "content/hu"
-    target = "content"
-    lang = "hu"
   [[module.mounts]]
     source = "static"
     target = "static"

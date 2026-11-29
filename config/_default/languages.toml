@@ -1,9 +1,11 @@
 [en]
-  title = "Armand Viktor Bozsik — Projects"
-  languageName = "English"
+  title = "Armand Viktor Bozsik · Projects"
+  label = "English"
+  contentDir = "content/en"
   weight = 1
 
 [hu]
-  title = "Bozsik Armand Viktor — Projektek"
-  languageName = "Magyar"
+  title = "Bozsik Armand Viktor · Projektek"
+  label = "Magyar"
+  contentDir = "content/hu"
   weight = 2

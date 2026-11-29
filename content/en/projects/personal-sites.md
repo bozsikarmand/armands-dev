@@ -3,13 +3,13 @@ title: "Personal site ecosystem"
 type: projects
 url: /en/projects/personal-sites/
 ---
-armands.blog, armands.cv and armands.site are not three separate websites — they are one system with a shared design language and a single source of truth.
+armands.blog, armands.cv and armands.site are not three separate websites. They are one system with a shared design language and a single source of truth.
 
 ## One system, three sites
 
-- **armands.blog** — the blog (zzo theme fork), EN/HU, full-text search
-- **armands.cv** — the interactive CV with a generated, print-perfect PDF
-- **armands.site** — the personal landing page
+- **armands.blog**: the blog (zzo theme fork), EN/HU, full-text search
+- **armands.cv**: the interactive CV with a generated, print-perfect PDF
+- **armands.site**: the personal landing page
 
 All three share the Monokai-based design tokens, the same language switcher, theme toggle and mobile menu patterns.
 
@@ -19,7 +19,7 @@ The CV content lives in `data/*.json` and drives everything: the CV page, the tw
 
 ## Shared contact pipeline
 
-Every contact form — on all three sites — posts to one Cloudflare Worker, which verifies a Turnstile token and sends the message through the Zoho Mail API. No email address is exposed anywhere on the sites.
+Every contact form (on all three sites) posts to one Cloudflare Worker, which verifies a Turnstile token and sends the message through the Zoho Mail API. No email address is exposed anywhere on the sites.
 
 ## Infrastructure
 

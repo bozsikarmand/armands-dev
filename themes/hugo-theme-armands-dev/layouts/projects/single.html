@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{- $langData := index site.Data site.Language.Lang | default (index site.Data "en") -}}
+{{- $langData := index hugo.Data site.Language.Lang | default (index hugo.Data "en") -}}
 {{- $projects := index $langData "projects" -}}
 {{- $id := .File.BaseFileName -}}
 {{- $project := dict -}}
