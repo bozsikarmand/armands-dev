@@ -20,6 +20,26 @@
     "detail": true
   },
   {
+    "id": "kesesfigyelo-a11y",
+    "title": "Késésfigyelő: accessibility case study",
+    "summary": "WCAG 2.2 AA audit and remediation of a 9-page Laravel transit app: from 1126 serious axe issues to 0 on the live site, guarded by axe-core and keyboard tests in CI.",
+    "tags": [
+      "WCAG 2.2",
+      "Accessibility",
+      "axe-core",
+      "Playwright",
+      "Laravel",
+      "GitHub Actions"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/kesesfigyelo-laravel",
+      "live": "https://kesesfigyelo-laravel.armands.dev"
+    },
+    "featured": true,
+    "detail": true
+  },
+  {
     "id": "bar-project",
     "title": "Bar Project",
     "summary": "Interactive 3D bar visualisation built for a computer graphics course: WebGL, custom shaders and procedural geometry.",
