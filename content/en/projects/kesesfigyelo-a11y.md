@@ -37,13 +37,30 @@ soon as an option was chosen.
 - **AI assistant dialog:** proper dialog semantics, focus moves in and stays
   in, Escape closes it and returns focus, answers are announced through a
   polite live region, the input has a label.
-- **Timing:** the automatic refresh pauses while the user is working on the
-  page; with reduced motion the counter updates once a second.
+- **Timing:** no automatic reload while the page is visible; a refresh link
+  shows when the data was loaded; with reduced motion the counter updates once
+  a second.
 - **Charts and map:** every chart has a data table below it, the map has
   per-stop and per-line tables with the status written out in words, vehicle
   markers are 24 × 24 px and the thousands of markers stay out of the tab
   order because the tables offer the same information.
 - **Forms:** choosing a line no longer submits the form on its own.
+
+## What only the screen reader showed
+
+After the automated checks I went through the site by hand with the Orca
+screen reader. It surfaced four problems no scanner reported:
+
+- The home page reloaded itself every minute and cut Orca off mid-sentence.
+  The first fix paused the reload only while typing or with the dialog open,
+  but a browser cannot tell that a screen reader is reading. The automatic
+  reload is now gone while the page is visible.
+- The number cards were read as one block of text, every label twice. They
+  are now a list with headings.
+- Decorative icons and long decimals were read out literally.
+- Charts were not read at all, and the collapsible data table would not open.
+  Every chart now has a text summary (lowest, highest and latest value), and
+  the data table opens with a button that reports its state.
 
 ## Keeping it fixed
 

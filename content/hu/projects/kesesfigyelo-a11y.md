@@ -36,14 +36,31 @@ pedig már a kiválasztáskor új oldalt töltött be.
 - **AI-asszisztens:** valódi dialógus szerep, a fókusz belép és bent marad,
   Escape-re bezárul és visszaadja a fókuszt, a válaszokat a képernyőolvasó
   bejelenti, a beviteli mezőnek van címkéje.
-- **Időzítés:** az automatikus frissítés szünetel, amíg a felhasználó az
-  oldalon dolgozik; csökkentett mozgás beállításnál a számláló másodpercenként
-  frissül.
+- **Időzítés:** látható lapon nincs automatikus újratöltés, helyette
+  „Frissítés” link mutatja az adatok idejét; csökkentett mozgás beállításnál a
+  számláló másodpercenként frissül.
 - **Diagramok és térkép:** minden diagram alatt adattábla, a térkép alatt
   megállónkénti és vonalankénti táblázat, az állapot szóval is kiírva; a
   járműjelölők 24 × 24 px-esek, és a több ezer jelölő nem kerül a
   tab-sorrendbe, mert a táblázatok ugyanazt az információt adják.
 - **Űrlapok:** a vonal kiválasztása önmagában nem küldi el az űrlapot.
+
+## Amit csak a képernyőolvasó mutatott meg
+
+Az automatikus tesztek után kézzel is végigmentem az oldalon az Orca
+képernyőolvasóval. Négy dolog derült ki, amit egyik szkenner sem jelzett:
+
+- A kezdőlap percenkénti újratöltése felolvasás közben megszakította az Orcát.
+  Az első változat csak gépelés és nyitott párbeszédablak alatt szüneteltette,
+  de a böngésző nem tudja, hogy épp képernyőolvasó dolgozik. Ezért látható
+  lapon az automatikus újratöltés megszűnt.
+- A számkártyák egyetlen szövegtömbként hangzottak el, minden címke kétszer.
+  Listák és címsorok lettek belőlük.
+- A díszítő ikonokat és a hosszú tizedes számokat szó szerint felolvasta.
+- A diagramokat egyáltalán nem olvasta fel, és a lenyitható adattáblát sem
+  nyitotta ki. Minden diagram kapott egy szöveges összefoglalót (legkisebb,
+  legnagyobb és utolsó érték), az adattáblát pedig egy állapotát jelző gomb
+  nyitja.
 
 ## Hogy ne romoljon el újra
 
