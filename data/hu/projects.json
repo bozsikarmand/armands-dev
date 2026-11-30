@@ -111,6 +111,26 @@
     "detail": true
   },
   {
+    "id": "homelab-orchestrator",
+    "title": "Homelab Orchestrator",
+    "summary": "Saját fejlesztésű vezérlősík, amely megerősíti a hypervisor-hostokat, és 349 definíciós katalógusból telepít szolgáltatásokat: OpenTofu Proxmoxon, titkok OpenBaóban, aláírt image-ek és SBOM a CI-ban. Publikus architektúra-leírás; a kód privát.",
+    "tags": [
+      "TypeScript",
+      "Proxmox",
+      "OpenTofu",
+      "OpenBao",
+      "Keycloak",
+      "Supply chain"
+    ],
+    "category": "homelab",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/homelab-architecture",
+      "live": ""
+    },
+    "featured": true,
+    "detail": false
+  },
+  {
     "id": "homelab-k3s",
     "title": "Homelab Kubernetes cluster",
     "summary": "Saját üzemeltetésű k3s klaszter GitOps folyamatos szállítással: minden szolgáltatás Gitben deklarálva, Argo CD automatikusan telepíti.",
