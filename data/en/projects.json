@@ -111,6 +111,26 @@
     "detail": true
   },
   {
+    "id": "homelab-orchestrator",
+    "title": "Homelab Orchestrator",
+    "summary": "Self-hosted control plane that hardens hypervisor hosts and deploys services from a catalog of 349 definitions: OpenTofu on Proxmox, secrets in OpenBao, signed images and SBOMs in CI. Public architecture overview; the code is private.",
+    "tags": [
+      "TypeScript",
+      "Proxmox",
+      "OpenTofu",
+      "OpenBao",
+      "Keycloak",
+      "Supply chain"
+    ],
+    "category": "homelab",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/homelab-architecture",
+      "live": ""
+    },
+    "featured": true,
+    "detail": false
+  },
+  {
     "id": "homelab-k3s",
     "title": "Homelab Kubernetes cluster",
     "summary": "Self-hosted k3s cluster with GitOps continuous delivery: every service declared in Git, deployed automatically by Argo CD.",
