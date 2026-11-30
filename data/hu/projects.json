@@ -20,6 +20,26 @@
     "detail": true
   },
   {
+    "id": "kesesfigyelo-a11y",
+    "title": "Késésfigyelő: akadálymentességi esettanulmány",
+    "summary": "Egy 9 oldalas Laravel-alkalmazás WCAG 2.2 AA auditja és javítása: az élő oldalon 1126 súlyos axe-hibából 0 lett, a CI-ban axe-core és billentyűzetes teszt őrzi.",
+    "tags": [
+      "WCAG 2.2",
+      "Akadálymentesség",
+      "axe-core",
+      "Playwright",
+      "Laravel",
+      "GitHub Actions"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/kesesfigyelo-laravel",
+      "live": "https://kesesfigyelo-laravel.armands.dev"
+    },
+    "featured": true,
+    "detail": true
+  },
+  {
     "id": "bar-project",
     "title": "Bar Project",
     "summary": "Interaktív 3D bár-vizualizáció számítógépes grafika kurzusra: WebGL, saját shaderek és procedurális geometria.",
