@@ -40,6 +40,25 @@
     "detail": true
   },
   {
+    "id": "plsql-deps",
+    "title": "plsql-deps",
+    "summary": "Dependency and impact analysis for Oracle PL/SQL and APEX: which subprograms, APEX components and scheduler jobs are affected by a change, from the data dictionary, PL/Scope and the APEX export. Python CLI with Mermaid, DOT and HTML output.",
+    "tags": [
+      "Oracle",
+      "PL/SQL",
+      "APEX",
+      "PL/Scope",
+      "Python"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/plsql-deps",
+      "live": ""
+    },
+    "featured": true,
+    "detail": false
+  },
+  {
     "id": "bar-project",
     "title": "Bar Project",
     "summary": "Interactive 3D bar visualisation built for a computer graphics course: WebGL, custom shaders and procedural geometry.",
