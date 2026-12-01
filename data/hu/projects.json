@@ -40,6 +40,25 @@
     "detail": true
   },
   {
+    "id": "kesesfigyelo-mcp",
+    "title": "kesesfigyelo-mcp",
+    "summary": "Csak olvasó MCP-szerver (Python, FastMCP), amelyen keresztül az AI-kliensek, például a Claude, élő adatból válaszolnak a budapesti közlekedés megbízhatóságáról, kiértékelő rendszerrel eszközhasználó modellekhez: etalon kérdéssor, megalapozottság- és elutasítás-ellenőrzés, ingyenes Groq- és helyi Ollama-futtatás.",
+    "tags": [
+      "MCP",
+      "Python",
+      "FastMCP",
+      "LLM evaluation",
+      "Claude"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/kesesfigyelo-mcp",
+      "live": ""
+    },
+    "featured": true,
+    "detail": false
+  },
+  {
     "id": "plsql-deps",
     "title": "plsql-deps",
     "summary": "Függőség- és hatáselemzés Oracle PL/SQL-hez és APEX-hez: mely alprogramokat, APEX-komponenseket és ütemezett jobokat érint egy változás, az adatszótár, a PL/Scope és az APEX-export alapján. Python CLI Mermaid-, DOT- és HTML-kimenettel.",

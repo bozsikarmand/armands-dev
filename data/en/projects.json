@@ -40,6 +40,25 @@
     "detail": true
   },
   {
+    "id": "kesesfigyelo-mcp",
+    "title": "kesesfigyelo-mcp",
+    "summary": "Read-only MCP server (Python, FastMCP) that lets AI clients such as Claude answer Budapest transit reliability questions from live data, with an evaluation harness for tool-using models: golden set, groundedness and refusal checks, free Groq and local Ollama runs.",
+    "tags": [
+      "MCP",
+      "Python",
+      "FastMCP",
+      "LLM evaluation",
+      "Claude"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/kesesfigyelo-mcp",
+      "live": ""
+    },
+    "featured": true,
+    "detail": false
+  },
+  {
     "id": "plsql-deps",
     "title": "plsql-deps",
     "summary": "Dependency and impact analysis for Oracle PL/SQL and APEX: which subprograms, APEX components and scheduler jobs are affected by a change, from the data dictionary, PL/Scope and the APEX export. Python CLI with Mermaid, DOT and HTML output.",
