@@ -40,6 +40,25 @@
     "detail": true
   },
   {
+    "id": "plsql-deps",
+    "title": "plsql-deps",
+    "summary": "Függőség- és hatáselemzés Oracle PL/SQL-hez és APEX-hez: mely alprogramokat, APEX-komponenseket és ütemezett jobokat érint egy változás, az adatszótár, a PL/Scope és az APEX-export alapján. Python CLI Mermaid-, DOT- és HTML-kimenettel.",
+    "tags": [
+      "Oracle",
+      "PL/SQL",
+      "APEX",
+      "PL/Scope",
+      "Python"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/plsql-deps",
+      "live": ""
+    },
+    "featured": true,
+    "detail": false
+  },
+  {
     "id": "bar-project",
     "title": "Bar Project",
     "summary": "Interaktív 3D bár-vizualizáció számítógépes grafika kurzusra: WebGL, saját shaderek és procedurális geometria.",
