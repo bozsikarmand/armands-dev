@@ -60,6 +60,5 @@
       "name": "404-en",
       "path": "/en/404.html"
     }
-  ],
-  "chromiumPath": "/home/abozsik/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome"
+  ]
 }
