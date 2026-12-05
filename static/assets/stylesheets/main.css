@@ -801,6 +801,7 @@ html, body { overflow-x: clip; }
 .project-card__image { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: calc(var(--au-radius) - 2px); border: 1px solid var(--border); }
 .project-card__problem { color: var(--text); font-size: 0.92rem; line-height: 1.55; margin: 0; }
 .project-card__problem strong { color: var(--accent); font-weight: 600; }
+[data-theme="monolight"] .project-card__problem strong { color: #1d5f6c; } /* a kártya #ddd6c8 hátterén az accent csak 3.54:1 – ez 5.0:1 (WCAG AA) */
 
 .project-card__links { display: flex; flex-wrap: wrap; gap: 1rem; padding-top: 0.4rem; }
 .project-card__links a {
