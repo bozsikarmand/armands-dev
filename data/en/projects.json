@@ -17,7 +17,8 @@
       "live": "https://kesesfigyelo.armands.dev"
     },
     "featured": true,
-    "detail": true
+    "detail": true,
+    "problem": "Which Budapest transit line runs late, when, and where does the schedule break down?"
   },
   {
     "id": "kesesfigyelo-a11y",
@@ -37,7 +38,8 @@
       "live": "https://kesesfigyelo-laravel.armands.dev"
     },
     "featured": true,
-    "detail": true
+    "detail": true,
+    "problem": "The Késésfigyelő web app had to meet WCAG 2.2 AA on every page, in both themes, and keep it on every push."
   },
   {
     "id": "kesesfigyelo-mcp",
@@ -56,7 +58,8 @@
       "live": ""
     },
     "featured": true,
-    "detail": false
+    "detail": false,
+    "problem": "How can an AI assistant answer Budapest transit reliability questions from live data, and how well do different models use it?"
   },
   {
     "id": "plsql-deps",
@@ -75,7 +78,8 @@
       "live": ""
     },
     "featured": true,
-    "detail": false
+    "detail": false,
+    "problem": "What breaks in a PL/SQL schema and its APEX application if I change this?"
   },
   {
     "id": "bar-project",
@@ -93,7 +97,8 @@
       "live": "https://bar.armands.dev"
     },
     "featured": true,
-    "detail": true
+    "detail": true,
+    "problem": "A computer graphics course task: a 3D scene generated entirely in code, without downloaded models."
   },
   {
     "id": "personal-sites",
@@ -111,7 +116,14 @@
       "live": "https://armands.site"
     },
     "featured": true,
-    "detail": true
+    "detail": true,
+    "problem": "Several personal sites needed one shared design language and a single source of truth for the CV data.",
+    "image": {
+      "src": "/assets/images/projects/personal-sites.webp",
+      "width": 800,
+      "height": 500,
+      "alt": "Screenshot of the armands.site landing page"
+    }
   },
   {
     "id": "neumann-archive",
@@ -127,7 +139,8 @@
     "links": {
       "live": "https://neumann.armands.dev"
     },
-    "detail": true
+    "detail": true,
+    "problem": "The original WordPress 3.8.5 competition site went offline years ago."
   },
   {
     "id": "vivace",
@@ -146,7 +159,8 @@
       "live": "https://status.armands.dev"
     },
     "featured": false,
-    "detail": true
+    "detail": true,
+    "problem": "Existing status pages need a PHP stack, live inside GitHub, or want SaaS accounts and subscriptions."
   },
   {
     "id": "homelab-orchestrator",
@@ -203,7 +217,8 @@
       "live": ""
     },
     "featured": false,
-    "detail": false
+    "detail": false,
+    "problem": "The family's repositories, CI and container registry should not depend on external SaaS."
   },
   {
     "id": "cloudflare-tunnels",
@@ -221,6 +236,7 @@
       "live": ""
     },
     "featured": false,
-    "detail": false
+    "detail": false,
+    "problem": "Homelab services must be reachable without open ports or public IP exposure."
   }
 ]

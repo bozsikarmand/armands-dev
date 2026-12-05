@@ -13,5 +13,5 @@ Hugo site for armands.dev (project showcase), EN/HU, deployed as a Cloudflare Wo
 
 ## Gotchas
 - CSP `script-src 'self'`: no inline JS; use external files with `defer`.
-- Width `100%`, never `100vw`; no new FontAwesome `fas` icons (use Iconoir via `partial "icon.html"`).
+- Width `100%`, never `100vw`; no Font Awesome: all icons, brand icons too, are Iconoir/Simple Icons SVGs via `partial "icon.html"`.
 - Shared ecosystem rules (armands-ui design layer, responsiveness, icons, CSP, visual tests) are in AGENTS.md (Hungarian); read it before UI changes.
