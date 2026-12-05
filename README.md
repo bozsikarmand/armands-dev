@@ -1,5 +1,70 @@
 # armands.dev
 
-A place for all of my projects.
+Project portfolio of Armand Viktor Bozsik: <https://armands.dev>.
+Static [Hugo](https://gohugo.io) site (English default, Hungarian second) with
+project pages and client-side search, served by a Cloudflare Worker with static
+assets. The Worker (`worker.js`) only serves the language-aware 404 page.
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/9ea8b420-ff44-4ca3-8f05-181c2c5ff91e/deploy-status)](https://app.netlify.com/sites/affectionate-bose-ab6687/deploys)
+## Quick start for reviewers
+
+Requirements: Git, Node.js 20+ and npm, on Linux x64/arm64
+or macOS (the build script downloads the matching Hugo binary).
+
+```sh
+git clone --recursive https://gitlab.com/bozsikarmand/armands-dev.git
+cd armands-dev
+npm install                 # playwright-core + jpeg-js, for the tests only
+npm run build               # pinned Hugo extended -> public/
+npm run serve               # http://localhost:1313/en/
+npm run setup:browser       # one-off: Playwright's headless Chromium (~100 MB)
+npm test                    # visual regression + responsive audit
+```
+
+- **Hugo version:** pinned in [`.hugo-version`](.hugo-version) (Dart Sass in
+  `.dart-sass-version`). `scripts/with-latest-hugo.sh` downloads exactly that
+  version into `.tools/` (checksum-verified, cached) and runs the given
+  command with it; every npm script goes through it. A Hugo on your `PATH` is
+  not used. Writing `latest` into the file restores the old "newest release"
+  behaviour.
+- **Forgot `--recursive`?** Run `git submodule update --init --recursive`
+  (the build script also does this when `themes/armands-ui` is empty).
+- **Tests:** `npm run test:visual` builds into `public-visual/`, serves it on
+  `127.0.0.1:8791` and compares screenshots (4 widths × 2 themes per page)
+  with the committed baselines in `visual/baseline/`; more than 2% changed
+  pixels fails. `npm run test:audit` (port 8792) checks layout invariants
+  (no horizontal overflow, header height, menu button, form spacing, tap
+  targets) over 16 widths. Run them one at a time. After an intended visual
+  change: `npm run test:visual:update`, review the images, commit them.
+  The baselines were recorded with the pinned Hugo and Playwright's headless
+  Chromium on Linux; other OSes or browsers may render fonts slightly
+  differently. `CHROMIUM_PATH=/path/to/chrome` overrides the browser.
+
+### What only works on Cloudflare
+
+- **Contact form:** posts to the armands.site Worker
+  (`https://armands.site/api/contact`), which accepts only the production
+  origins. Locally the form renders but cannot send.
+- **404 handling:** done by `worker.js` (`not_found_handling = "none"`);
+  `npm run serve` shows Hugo's own 404 behaviour instead. To run the Worker:
+  `npm run build && npx wrangler dev`.
+- **Deploy:** Cloudflare Workers Builds, triggered by pushes to the GitLab
+  repository. Build command: `bash scripts/with-latest-hugo.sh hugo --gc --minify`,
+  then `wrangler deploy` with [`wrangler.toml`](wrangler.toml) (assets from
+  `public/`).
+
+## Structure
+
+| Path | Contents |
+|---|---|
+| `config/_default/` | Hugo configuration, languages, menus |
+| `content/{en,hu}/projects/` | project pages |
+| `data/` | project card data |
+| `themes/hugo-theme-armands-dev/` | site layouts (incl. search index) and i18n |
+| `themes/armands-ui/` | shared UI component (git submodule, [armands-ui](https://gitlab.com/bozsikarmand/armands-ui)); this site is its reference consumer |
+| `static/` | site-specific CSS, JS and images |
+| `worker.js`, `wrangler.toml` | Cloudflare Worker |
+| `visual/` | visual regression runner, responsive audit, baselines |
+| `scripts/with-latest-hugo.sh` | pinned Hugo + Dart Sass download and wrapper |
+
+Contributor notes for the whole armands ecosystem (in Hungarian) are in
+[AGENTS.md](AGENTS.md).
