@@ -30,7 +30,7 @@
   name = "ui.nav_labs"
   url = "https://labs.armands.dev"
   weight = 60
-  params.icon = "tools"
+  params.icon = "flask"
 [[main]]
   name = "ui.nav_contact"
   url = "/contact/"
