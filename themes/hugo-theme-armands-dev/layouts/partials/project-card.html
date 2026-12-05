@@ -1,5 +1,8 @@
 {{- $detail := .detail | default false -}}
-<article class="project-card au-card au-card--hover{{ if .featured }} project-card--featured{{ end }}" data-category="{{ .category }}" data-tags="{{ delimit .tags " " | lower }}">
+<article class="project-card au-card au-card--hover{{ if .featured }} project-card--featured{{ end }}{{ if .image }} project-card--has-image{{ end }}" data-category="{{ .category }}" data-tags="{{ delimit .tags " " | lower }}">
+  {{- with .image }}
+  <img class="project-card__image" src="{{ .src }}" width="{{ .width }}" height="{{ .height }}" alt="{{ .alt }}" loading="lazy" decoding="async">
+  {{- end }}
   <div class="project-card__head">
     <h3 class="project-card__title">
       {{ if $detail }}
@@ -10,12 +13,15 @@
     </h3>
     <span class="project-card__badge project-card__badge--{{ .category }}">{{ i18n (printf "ui.cat_%s" .category) }}</span>
   </div>
+  {{- with .problem }}
+  <p class="project-card__problem"><strong>{{ i18n "ui.problem" }}:</strong> {{ . }}</p>
+  {{- end }}
   <p class="project-card__summary">{{ .summary }}</p>
   <ul class="project-card__tags">
     {{ range .tags }}<li class="au-tag">{{ . }}</li>{{ end }}
   </ul>
   <div class="project-card__links">
-    {{ with .links.repo }}<a href="{{ . }}" target="_blank" rel="noopener"><i class="fab fa-gitlab"></i> {{ i18n "ui.repo" }}</a>{{ end }}
+    {{ with .links.repo }}<a href="{{ . }}" target="_blank" rel="noopener">{{ partial "icon.html" "gitlab-full" }} {{ i18n "ui.repo" }}</a>{{ end }}
     {{ with .links.live }}<a href="{{ . }}" target="_blank" rel="noopener">{{ partial "icon.html" "open-new-window" }} {{ i18n "ui.live" }}</a>{{ end }}
     {{ if $detail }}<a href="{{ relLangURL (printf "/projects/%s/" .id) }}">{{ partial "icon.html" "info-circle" }} {{ i18n "ui.details" }}</a>{{ end }}
   </div>

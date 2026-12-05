@@ -17,7 +17,8 @@
       "live": "https://kesesfigyelo.armands.dev"
     },
     "featured": true,
-    "detail": true
+    "detail": true,
+    "problem": "Melyik budapesti járat késik, mikor, és hol borul fel a menetrend?"
   },
   {
     "id": "kesesfigyelo-a11y",
@@ -37,7 +38,8 @@
       "live": "https://kesesfigyelo-laravel.armands.dev"
     },
     "featured": true,
-    "detail": true
+    "detail": true,
+    "problem": "A Késésfigyelő webalkalmazásnak minden oldalon, mindkét témában teljesítenie kellett a WCAG 2.2 AA-t, és ezt minden pushnál meg kell tartania."
   },
   {
     "id": "kesesfigyelo-mcp",
@@ -56,7 +58,8 @@
       "live": ""
     },
     "featured": true,
-    "detail": false
+    "detail": false,
+    "problem": "Hogyan válaszolhat egy AI-asszisztens élő adatból a budapesti közlekedés megbízhatóságáról, és mennyire jól használják ezt a különböző modellek?"
   },
   {
     "id": "plsql-deps",
@@ -75,7 +78,8 @@
       "live": ""
     },
     "featured": true,
-    "detail": false
+    "detail": false,
+    "problem": "Mi romlik el egy PL/SQL-sémában és a ráépülő APEX-alkalmazásban, ha ezt megváltoztatom?"
   },
   {
     "id": "bar-project",
@@ -93,7 +97,8 @@
       "live": "https://bar.armands.dev"
     },
     "featured": true,
-    "detail": true
+    "detail": true,
+    "problem": "Számítógépes grafika kurzusfeladat: teljesen kódból generált 3D jelenet, letöltött modellek nélkül."
   },
   {
     "id": "personal-sites",
@@ -111,7 +116,14 @@
       "live": "https://armands.site"
     },
     "featured": true,
-    "detail": true
+    "detail": true,
+    "problem": "Több személyes oldalnak közös dizájnnyelv és egyetlen CV-adatforrás kellett.",
+    "image": {
+      "src": "/assets/images/projects/personal-sites.webp",
+      "width": 800,
+      "height": 500,
+      "alt": "Az armands.site nyitóoldalának képernyőképe"
+    }
   },
   {
     "id": "neumann-archive",
@@ -127,7 +139,8 @@
     "links": {
       "live": "https://neumann.armands.dev"
     },
-    "detail": true
+    "detail": true,
+    "problem": "Az eredeti WordPress 3.8.5-ös pályázati oldal évekkel ezelőtt elérhetetlenné vált."
   },
   {
     "id": "vivace",
@@ -146,7 +159,8 @@
       "live": "https://status.armands.dev"
     },
     "featured": false,
-    "detail": true
+    "detail": true,
+    "problem": "A meglévő státuszoldalak PHP-stacket igényelnek, a GitHubhoz kötöttek, vagy SaaS-fiókot és előfizetést kérnek."
   },
   {
     "id": "homelab-orchestrator",
@@ -203,7 +217,8 @@
       "live": ""
     },
     "featured": false,
-    "detail": false
+    "detail": false,
+    "problem": "A család repói, a CI és a container registry ne függjenek külső SaaS-tól."
   },
   {
     "id": "cloudflare-tunnels",
@@ -221,6 +236,7 @@
       "live": ""
     },
     "featured": false,
-    "detail": false
+    "detail": false,
+    "problem": "A homelab szolgáltatásainak nyitott portok és publikus IP nélkül kell elérhetőnek lenniük."
   }
 ]
