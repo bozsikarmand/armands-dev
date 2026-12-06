@@ -68,3 +68,8 @@ npm test                    # visual regression + responsive audit
 
 Contributor notes for the whole armands ecosystem (in Hungarian) are in
 [AGENTS.md](AGENTS.md).
+
+## Licence
+
+- **Code** (layouts, styles, scripts, configuration): MIT, see [LICENSE](LICENSE).
+- **Content** (texts under `content/`, photos, drawings, other media): all rights reserved by the respective authors; not covered by the MIT licence.

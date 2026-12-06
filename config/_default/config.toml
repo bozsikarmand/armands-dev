@@ -25,5 +25,6 @@ disableKinds = ["taxonomy", "term", "RSS"]
 
 # armands-ui közös nav/lábléc (themes/armands-ui, lásd annak README-jét)
 [params.armandsUI.footer]
+  license = "https://github.com/bozsikarmand/armands-dev/blob/master/LICENSE"
   wrap = true
   owner = "Armand Viktor Bozsik"
