@@ -1,3 +1,4 @@
+{{- $name := cond (eq site.Language.Lang "hu") "Bozsik Armand Viktor" "Armand Viktor Bozsik" -}}
 <meta charset="UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
 <title>{{ .Title }}</title>
@@ -5,11 +6,11 @@
 <meta name="robots" content="index, follow"/>
 <meta name="referrer" content="always"/>
 <meta name="theme-color" content="#000000"/>
-<meta property="og:title" content="Armand Viktor Bozsik"/>
+<meta property="og:title" content="{{ $name }}"/>
 <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}"/>
 <meta property="og:url" content="{{ .Permalink }}"/>
-{{ partial "armands-ui/og.html" (dict "page" . "name" (cond (eq site.Language.Lang "hu") "Bozsik Armand Viktor" "Armand Viktor Bozsik") "line" (cond .IsHome (i18n "ui.tagline") .Title)) }}
-<meta name="twitter:title" content="Armand Viktor Bozsik">
+{{ partial "armands-ui/og.html" (dict "page" . "name" $name "line" (cond .IsHome (i18n "ui.tagline") .Title)) }}
+<meta name="twitter:title" content="{{ $name }}">
 <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}"/>
 <meta name="twitter:site" content="@bozsikarmand">
 <meta name="twitter:creator" content="@bozsikarmand">
@@ -29,7 +30,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "Armand Viktor Bozsik",
+  "name": {{ $name | jsonify | safeJS }},
   "url": "https://armands.site/",
   "sameAs": [
     "https://github.com/bozsikarmand",

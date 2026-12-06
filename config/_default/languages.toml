@@ -9,3 +9,5 @@
   label = "Magyar"
   contentDir = "content/hu"
   weight = 2
+  [hu.params.armandsUI.footer]
+    owner = "Bozsik Armand Viktor"
