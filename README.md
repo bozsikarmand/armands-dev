@@ -48,7 +48,7 @@ npm test                    # visual regression + responsive audit
   `npm run serve` shows Hugo's own 404 behaviour instead. To run the Worker:
   `npm run build && npx wrangler dev`.
 - **Deploy:** Cloudflare Workers Builds, triggered by pushes to the GitLab
-  repository. Build command: `bash scripts/with-latest-hugo.sh hugo --gc --minify`,
+  repository. Build command: `bash scripts/with-latest-hugo.sh hugo`,
   then `wrangler deploy` with [`wrangler.toml`](wrangler.toml) (assets from
   `public/`).
 
