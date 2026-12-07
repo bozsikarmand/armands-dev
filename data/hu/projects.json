@@ -42,6 +42,26 @@
     "problem": "A Késésfigyelő webalkalmazásnak minden oldalon, mindkét témában teljesítenie kellett a WCAG 2.2 AA-t, és ezt minden pushnál meg kell tartania."
   },
   {
+    "id": "kesesfigyelo-apex",
+    "title": "Késésfigyelő: Oracle APEX-változat",
+    "summary": "A közlekedési késésfigyelő teljesen egy Oracle 26ai adatbázison belül: DBMS_SCHEDULER és UTL_HTTP gyűjtő, PL/SQL protobuf-dekóder, óránkénti megbízhatósági mutatók és 9 oldalas APEX-app AI-asszisztenssel.",
+    "tags": [
+      "Oracle APEX",
+      "PL/SQL",
+      "Oracle 26ai",
+      "GTFS-RT",
+      "DBMS_SCHEDULER"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/kesesfigyelo-apex",
+      "live": "https://kesesfigyelo-apex.armands.dev/ords/r/kfg/kesfig/"
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Futhat-e egy percenkénti adatpipeline alkalmazásszerver nélkül, csak az adatbázisban?"
+  },
+  {
     "id": "kesesfigyelo-mcp",
     "title": "kesesfigyelo-mcp",
     "summary": "Csak olvasó MCP-szerver (Python, FastMCP), amelyen keresztül az AI-kliensek, például a Claude, élő adatból válaszolnak a budapesti közlekedés megbízhatóságáról, kiértékelő rendszerrel eszközhasználó modellekhez: etalon kérdéssor, megalapozottság- és elutasítás-ellenőrzés, ingyenes Groq- és helyi Ollama-futtatás.",
@@ -60,6 +80,44 @@
     "featured": true,
     "detail": false,
     "problem": "Hogyan válaszolhat egy AI-asszisztens élő adatból a budapesti közlekedés megbízhatóságáról, és mennyire jól használják ezt a különböző modellek?"
+  },
+  {
+    "id": "ai-db-insights",
+    "title": "AI Database Insights",
+    "summary": "Oracle APEX-app: természetes nyelvű kérdésből LLM ír SQL-t, hat réteg PL/SQL-védelem mögött, mellette biztonsági labor (TOTP MFA, helyreállító kódok, Argon2, DBMS_CRYPTO, audit napló). Konténerekben fut helyben.",
+    "tags": [
+      "Oracle APEX",
+      "PL/SQL",
+      "LLM",
+      "Biztonság",
+      "MFA",
+      "Docker"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/ai-db-insights"
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Hogyan válaszolhat egy LLM élő adatbázisról úgy, hogy soha ne futtathasson tetszőleges SQL-t?"
+  },
+  {
+    "id": "apex-mcp",
+    "title": "apex-mcp",
+    "summary": "MCP-szerver 86 eszközzel Oracle APEX 24.2 appok építésére és módosítására AI-kliensből: appok, CRUD-oldalak, diagramok, hitelesítés, REST-végpontok. FastMCP, oracledb thin driver mTLS-en.",
+    "tags": [
+      "MCP",
+      "Python",
+      "FastMCP",
+      "Oracle APEX"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/apex-mcp"
+    },
+    "featured": false,
+    "detail": false,
+    "problem": "Az APEX-appok építése sok kattintás az App Builderben; a rutinrészt egy AI-kliens is elvégezhetné."
   },
   {
     "id": "plsql-deps",
@@ -94,7 +152,7 @@
     ],
     "category": "software",
     "links": {
-      "repo": "https://github.com/bozsikarmand/narrative-pipeline-unity",
+      "repo": "https://gitlab.com/bozsikarmand/narrative-pipeline-unity",
       "live": "https://narrative.armands.dev"
     },
     "featured": true,
@@ -163,6 +221,40 @@
     "problem": "Az eredeti WordPress 3.8.5-ös pályázati oldal évekkel ezelőtt elérhetetlenné vált."
   },
   {
+    "id": "ambulanc",
+    "title": "Ambulanc: állatszállítás az Erdőmentőknek",
+    "summary": "Szakmai gyakorlat (2019) az Erdőmentők Alapítványnál: PHP és MySQL webalkalmazás a gondozott állatok szállításának szervezésére, később Laravelben újraépítve.",
+    "tags": [
+      "PHP",
+      "MySQL",
+      "Laravel",
+      "Szakmai gyakorlat"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/ambulanc"
+    },
+    "featured": false,
+    "detail": false,
+    "problem": "A mentett állatokat szállító önkénteseket kézzel kellett összehangolni."
+  },
+  {
+    "id": "bookshop-thesis",
+    "title": "Könyvesbolti rendszer (szakdolgozat)",
+    "summary": "Egy könyvesbolt működésének elemzése és digitális alapokra helyezése: SSADM-mel tervezett disztribúciós platform és asztali alkalmazás C#, WPF, LINQ és MSSQL alapon, a teljes szoftver-életcikluson át.",
+    "tags": [
+      "C#",
+      "WPF",
+      "LINQ",
+      "MSSQL",
+      "SSADM"
+    ],
+    "category": "software",
+    "links": {},
+    "featured": false,
+    "detail": false
+  },
+  {
     "id": "vivace",
     "title": "Vivace",
     "summary": "Single-tenant, config-as-code státuszoldal – egy status.yml, egy SQLite adatbázis, egy statikus frontend. Ugyanaz a mag, két vékony adapter: Cloudflare Workers (cron + D1) vagy sima Node.js (beépített scheduler + node:sqlite). Fiókok és admin felület nélkül.",
@@ -200,6 +292,22 @@
       "live": ""
     },
     "featured": true,
+    "detail": false
+  },
+  {
+    "id": "oracle-apex-dev",
+    "title": "Oracle APEX fejlesztői környezet",
+    "summary": "Konténerizált Oracle AI Database 26ai Free ORDS-szel, APEX-szel és SQLcl-lel PL/SQL- és APEX-fejlesztéshez: egy paranccsal indul, angol és magyar dokumentációval.",
+    "tags": [
+      "Docker",
+      "Oracle 26ai",
+      "APEX",
+      "ORDS",
+      "Bash"
+    ],
+    "category": "software",
+    "links": {},
+    "featured": false,
     "detail": false
   },
   {
