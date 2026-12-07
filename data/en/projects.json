@@ -82,6 +82,26 @@
     "problem": "What breaks in a PL/SQL schema and its APEX application if I change this?"
   },
   {
+    "id": "narrative-pipeline",
+    "title": "Narrative Pipeline",
+    "summary": "Unity package that takes a narrative game's text from Ink script to a localised, tested build: stable line keys, PO round-trip, render checks, playthrough tests on every branch, with a playable WebGL demo.",
+    "tags": [
+      "Unity",
+      "C#",
+      "Ink",
+      "Localisation",
+      "Python"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://github.com/bozsikarmand/narrative-pipeline-unity",
+      "live": "https://narrative.armands.dev"
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Text in a narrative game changes until late, and every change can break a translation, a text box or a branch."
+  },
+  {
     "id": "bar-project",
     "title": "Bar Project",
     "summary": "Interactive 3D bar visualisation built for a computer graphics course: WebGL, custom shaders and procedural geometry.",

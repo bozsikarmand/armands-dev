@@ -82,6 +82,26 @@
     "problem": "Mi romlik el egy PL/SQL-sémában és a ráépülő APEX-alkalmazásban, ha ezt megváltoztatom?"
   },
   {
+    "id": "narrative-pipeline",
+    "title": "Narrative Pipeline",
+    "summary": "Unity-csomag, amely egy narratív játék szövegét az Ink-forgatókönyvtől a lokalizált, tesztelt buildig viszi: stabil sorkulcsok, PO-kör, renderellenőrzés, végigjátszási tesztek minden ágon, játszható WebGL demóval.",
+    "tags": [
+      "Unity",
+      "C#",
+      "Ink",
+      "Lokalizáció",
+      "Python"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://github.com/bozsikarmand/narrative-pipeline-unity",
+      "live": "https://narrative.armands.dev"
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Egy narratív játék szövege a végéig változik, és minden változás elronthat egy fordítást, egy szövegdobozt vagy egy ágat."
+  },
+  {
     "id": "bar-project",
     "title": "Bar Project",
     "summary": "Interaktív 3D bár-vizualizáció számítógépes grafika kurzusra: WebGL, saját shaderek és procedurális geometria.",
