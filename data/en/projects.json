@@ -120,6 +120,24 @@
     "problem": "Building APEX apps means many clicks in App Builder; an AI client could do the routine part."
   },
   {
+    "id": "nexus",
+    "title": "Nexus: modular business platform (prototype)",
+    "summary": "A prototype platform for organisations that run on volunteers and shifts: a Laravel 12 + React 19 app (Reverb WebSockets, web push, hours tracking, GDPR documents) migrated into a modular, multi-tenant Oracle APEX 26.1 app with RBAC, MFA and theatre, invoicing and animal-transport modules.",
+    "tags": [
+      "Oracle APEX",
+      "APEXlang",
+      "PL/SQL",
+      "Laravel",
+      "React",
+      "Multi-tenant"
+    ],
+    "category": "software",
+    "links": {},
+    "featured": false,
+    "detail": false,
+    "problem": "Could one platform serve several small organisations, each with its own modules, users and roles?"
+  },
+  {
     "id": "plsql-deps",
     "title": "plsql-deps",
     "summary": "Dependency and impact analysis for Oracle PL/SQL and APEX: which subprograms, APEX components and scheduler jobs are affected by a change, from the data dictionary, PL/Scope and the APEX export. Python CLI with Mermaid, DOT and HTML output.",
@@ -306,7 +324,9 @@
       "Bash"
     ],
     "category": "software",
-    "links": {},
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/oracle-apex-dev"
+    },
     "featured": false,
     "detail": false
   },

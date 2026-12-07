@@ -120,6 +120,24 @@
     "problem": "Az APEX-appok építése sok kattintás az App Builderben; a rutinrészt egy AI-kliens is elvégezhetné."
   },
   {
+    "id": "nexus",
+    "title": "Nexus: moduláris üzleti platform (prototípus)",
+    "summary": "Prototípus platform önkéntesekkel és beosztásokkal dolgozó szervezeteknek: egy Laravel 12 + React 19 app (Reverb WebSocket, web push, munkaidő-nyilvántartás, GDPR-dokumentáció) átültetése moduláris, több bérlős Oracle APEX 26.1 appba RBAC-cal, MFA-val, valamint színházi, számlázási és állatszállítási modullal.",
+    "tags": [
+      "Oracle APEX",
+      "APEXlang",
+      "PL/SQL",
+      "Laravel",
+      "React",
+      "Több bérlős"
+    ],
+    "category": "software",
+    "links": {},
+    "featured": false,
+    "detail": false,
+    "problem": "Kiszolgálhat-e egy platform több kis szervezetet, mindegyiket saját modulokkal, felhasználókkal és szerepkörökkel?"
+  },
+  {
     "id": "plsql-deps",
     "title": "plsql-deps",
     "summary": "Függőség- és hatáselemzés Oracle PL/SQL-hez és APEX-hez: mely alprogramokat, APEX-komponenseket és ütemezett jobokat érint egy változás, az adatszótár, a PL/Scope és az APEX-export alapján. Python CLI Mermaid-, DOT- és HTML-kimenettel.",
@@ -306,7 +324,9 @@
       "Bash"
     ],
     "category": "software",
-    "links": {},
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/oracle-apex-dev"
+    },
     "featured": false,
     "detail": false
   },
