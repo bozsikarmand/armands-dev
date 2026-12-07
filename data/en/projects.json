@@ -197,6 +197,25 @@
     "problem": "A computer graphics course task: a 3D scene generated entirely in code, without downloaded models."
   },
   {
+    "id": "obstacle",
+    "title": "Obstacle course (multimedia course, 2019)",
+    "summary": "Browser game written for a university multimedia course: three levels, collect the blue boxes and avoid the red ones with the keyboard. Plain JavaScript and jQuery; the music is by Rolemusic.",
+    "tags": [
+      "JavaScript",
+      "jQuery",
+      "HTML5",
+      "Game",
+      "Coursework"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/multimedia-assignment",
+      "live": "https://obstacle.armands.dev"
+    },
+    "featured": false,
+    "detail": false
+  },
+  {
     "id": "personal-sites",
     "title": "Personal site ecosystem",
     "summary": "armands.blog · armands.cv · armands.site: three Hugo sites with a unified Monokai design system, single-source CV data, CI-built PDFs and a shared contact pipeline (Cloudflare Worker + Zoho Mail + Turnstile).",

@@ -197,6 +197,25 @@
     "problem": "Számítógépes grafika kurzusfeladat: teljesen kódból generált 3D jelenet, letöltött modellek nélkül."
   },
   {
+    "id": "obstacle",
+    "title": "Akadálypálya (multimédia kurzus, 2019)",
+    "summary": "Böngészős játék egyetemi multimédia kurzusra: három pálya, a kék dobozokat össze kell szedni, a pirosakat billentyűzettel kikerülni. Sima JavaScript és jQuery; a zene Rolemusic munkája.",
+    "tags": [
+      "JavaScript",
+      "jQuery",
+      "HTML5",
+      "Játék",
+      "Kurzusfeladat"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/multimedia-assignment",
+      "live": "https://obstacle.armands.dev"
+    },
+    "featured": false,
+    "detail": false
+  },
+  {
     "id": "personal-sites",
     "title": "Személyes oldal-rendszer",
     "summary": "armands.blog · armands.cv · armands.site: három Hugo-oldal egységes Monokai dizájnrendszerrel, egységes CV-adatforrással, CI-vel épített PDF-ekkel és közös kapcsolati csővezetékkel (Cloudflare Worker + Zoho Mail + Turnstile).",
