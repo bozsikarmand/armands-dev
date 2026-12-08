@@ -288,7 +288,7 @@
   {
     "id": "personal-sites",
     "title": "Personal site ecosystem",
-    "summary": "armands.blog · armands.cv · armands.site: three Hugo sites with a unified Monokai design system, single-source CV data, CI-built PDFs and a shared contact pipeline (Cloudflare Worker + Zoho Mail + Turnstile).",
+    "summary": "armands.dev · armands.site · armands.cv · armands.blog · labs.armands.dev · status.armands.dev: Hugo sites on one shared theme module (armands-ui), with single-source CV data, CI-built PDFs, a shared contact pipeline (Cloudflare Worker + Zoho Mail + Turnstile), visual regression tests and outside monitoring.",
     "tags": [
       "Hugo",
       "Cloudflare Workers",
@@ -302,7 +302,7 @@
     },
     "featured": true,
     "detail": true,
-    "problem": "Several personal sites needed one shared design language and a single source of truth for the CV data.",
+    "problem": "Several personal sites needed one shared design language, a single source of truth for the CV data and monitoring from outside.",
     "image": {
       "src": "/assets/images/projects/personal-sites.webp",
       "width": 800,

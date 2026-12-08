@@ -288,7 +288,7 @@
   {
     "id": "personal-sites",
     "title": "Személyes oldal-rendszer",
-    "summary": "armands.blog · armands.cv · armands.site: három Hugo-oldal egységes Monokai dizájnrendszerrel, egységes CV-adatforrással, CI-vel épített PDF-ekkel és közös kapcsolati csővezetékkel (Cloudflare Worker + Zoho Mail + Turnstile).",
+    "summary": "armands.dev · armands.site · armands.cv · armands.blog · labs.armands.dev · status.armands.dev: Hugo-oldalak egy közös témamodulon (armands-ui), egységes CV-adatforrással, CI-ben épített PDF-ekkel, közös kapcsolati csővezetékkel (Cloudflare Worker + Zoho Mail + Turnstile), vizuális regressziós tesztekkel és külső monitorozással.",
     "tags": [
       "Hugo",
       "Cloudflare Workers",
@@ -302,7 +302,7 @@
     },
     "featured": true,
     "detail": true,
-    "problem": "Több személyes oldalnak közös dizájnnyelv és egyetlen CV-adatforrás kellett.",
+    "problem": "Több személyes oldalnak közös dizájnnyelv, egyetlen CV-adatforrás és kívülről végzett monitorozás kellett.",
     "image": {
       "src": "/assets/images/projects/personal-sites.webp",
       "width": 800,
