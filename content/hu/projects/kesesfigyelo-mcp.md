@@ -52,7 +52,8 @@ Minden válasznál ellenőrzött:
 - **elutasítás**, ha nincs adat, és „nem található” ismeretlen vonalnál
 - **a válasz nyelve**
 
-A futtató bármely OpenAI-kompatibilis végponttal működik. Csak ingyenes
+A kiértékelő ma már az [mcp-grounded-evals](/hu/projects/mcp-grounded-evals/)
+csomag. Bármely OpenAI-kompatibilis végponttal működik. Csak ingyenes
 lehetőségeket használtam: a Groq ingyenes keretét és egy helyi Ollamát.
 Eredmények a 46 esetre (a fixture-ök 2026. december 1-jén rögzítve):
 

@@ -51,7 +51,8 @@ Each answer is checked for:
 - **refusal** when there is no data, and "not found" for unknown lines
 - **answer language**
 
-The runner works with any OpenAI-compatible endpoint. Only free options were
+The harness is now the [mcp-grounded-evals](/en/projects/mcp-grounded-evals/)
+package. It works with any OpenAI-compatible endpoint. Only free options were
 used: Groq's free tier and a local Ollama. Results on the 46 cases (fixtures
 recorded on 1 December 2026):
 

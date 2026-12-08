@@ -82,6 +82,26 @@
     "problem": "Hogyan válaszolhat egy AI-asszisztens élő adatból a budapesti közlekedés megbízhatóságáról, és mennyire jól használják ezt a különböző modellek?"
   },
   {
+    "id": "mcp-grounded-evals",
+    "title": "mcp-grounded-evals: adatra épülő kiértékelés MCP-szerverekhez",
+    "summary": "Python-csomag és parancssori eszköz, amely azt méri, mennyire jól használ egy LLM egy MCP-szervert: az eszközválasztást, az argumentumokat és a tényeket rögzített adatokhoz méri, megalapozottság-, elutasítás-, „nem található”- és nyelvellenőrzéssel. Bármely OpenAI-kompatibilis végponttal működik; a PyPI-n elérhető.",
+    "tags": [
+      "MCP",
+      "Python",
+      "LLM evaluation",
+      "PyPI",
+      "FastMCP"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/mcp-grounded-evals",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Hogyan dönthető el LLM-bíró nélkül, hogy egy modell az MCP-szerverem adataiból válaszol-e?"
+  },
+  {
     "id": "ai-db-insights",
     "title": "AI Database Insights",
     "summary": "Oracle APEX-app: természetes nyelvű kérdésből LLM ír SQL-t, hat réteg PL/SQL-védelem mögött, mellette biztonsági labor (TOTP MFA, helyreállító kódok, Argon2, DBMS_CRYPTO, audit napló). Konténerekben fut helyben.",

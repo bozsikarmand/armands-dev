@@ -82,6 +82,26 @@
     "problem": "How can an AI assistant answer Budapest transit reliability questions from live data, and how well do different models use it?"
   },
   {
+    "id": "mcp-grounded-evals",
+    "title": "mcp-grounded-evals: grounded evals for MCP servers",
+    "summary": "Python package and CLI that tests how well an LLM uses an MCP server: tool choice, arguments and facts are checked against recorded data, with groundedness, refusal, \"not found\" and language checks. Works with any OpenAI-compatible endpoint; published on PyPI.",
+    "tags": [
+      "MCP",
+      "Python",
+      "LLM evaluation",
+      "PyPI",
+      "FastMCP"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/mcp-grounded-evals",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "How can I tell whether a model answers from my MCP server's data, without an LLM judge?"
+  },
+  {
     "id": "ai-db-insights",
     "title": "AI Database Insights",
     "summary": "Oracle APEX app: plain-language questions turned into SQL by an LLM behind six layers of PL/SQL guardrails, plus a security lab (TOTP MFA, recovery codes, Argon2, DBMS_CRYPTO, audit log). Runs locally in containers.",
