@@ -357,7 +357,9 @@
       "SSADM"
     ],
     "category": "software",
-    "links": {},
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/bsc-thesis-implementation"
+    },
     "featured": false,
     "detail": true
   },
