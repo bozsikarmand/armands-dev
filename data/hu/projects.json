@@ -13,7 +13,7 @@
     ],
     "category": "software",
     "links": {
-      "repo": "",
+      "repo": "https://gitlab.com/bozsikarmand/budapest-transit-delays-v3",
       "live": "https://kesesfigyelo.armands.dev"
     },
     "featured": true,
