@@ -47,3 +47,8 @@ Testing followed use-case-based test protocols.
 
 The thesis listed the next steps: a web version on ASP.NET Core, two-factor
 login, online payment, and book data from an ISBN service.
+
+Source: the thesis, its database and the code are in
+[bsc-thesis-bookshop](https://gitlab.com/bozsikarmand/bsc-thesis-bookshop); the submitted
+implementation package is in
+[bsc-thesis-implementation](https://gitlab.com/bozsikarmand/bsc-thesis-implementation).

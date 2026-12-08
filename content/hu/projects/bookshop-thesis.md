@@ -47,3 +47,8 @@ A tesztelés használatieset-alapú tesztjegyzőkönyvek szerint történt.
 
 A dolgozat felsorolta a következő lépéseket: webes változat ASP.NET Core-on,
 kétlépcsős belépés, online fizetés és könyvadatok ISBN-szolgáltatásból.
+
+Forrás: a dolgozat, az adatbázis és a kód a
+[bsc-thesis-bookshop](https://gitlab.com/bozsikarmand/bsc-thesis-bookshop) repóban van, a beadott
+implementációs csomag a
+[bsc-thesis-implementation](https://gitlab.com/bozsikarmand/bsc-thesis-implementation) repóban.
