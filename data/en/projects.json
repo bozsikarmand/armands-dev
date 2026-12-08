@@ -102,6 +102,39 @@
     "problem": "How can an LLM answer questions over a live database without ever being trusted to run arbitrary SQL?"
   },
   {
+    "id": "openportal",
+    "title": "openportal: open-source low-code platform",
+    "summary": "An APEX-style, metadata-driven low-code platform on open foundations: the engine is PL/pgSQL in PostgreSQL 16, FastAPI is a thin HTTP adapter, pages are edited in the browser with a block editor. Row-Level Security per tenant, REST API, webhooks, workflows. The code is private.",
+    "tags": [
+      "PostgreSQL",
+      "PL/pgSQL",
+      "FastAPI",
+      "Low-code",
+      "Row-Level Security"
+    ],
+    "category": "software",
+    "links": {},
+    "featured": false,
+    "detail": true,
+    "problem": "Does the \"everything in the database\" design of Oracle APEX hold on a stack with no licence cost?"
+  },
+  {
+    "id": "blockportal",
+    "title": "BlockPortal: block-editor portal in Oracle APEX (prototype)",
+    "summary": "An Oracle APEX 26.2 portal whose pages are built with a Gutenberg-style block editor inside the app: pages are rows, one PL/SQL renderer draws them, users pick from approved blocks and queries, versions roll back in one click. The code is private.",
+    "tags": [
+      "Oracle APEX",
+      "PL/SQL",
+      "Oracle 26ai",
+      "Low-code"
+    ],
+    "category": "software",
+    "links": {},
+    "featured": false,
+    "detail": true,
+    "problem": "Can business users reshape APEX pages without ever writing SQL or HTML?"
+  },
+  {
     "id": "apex-mcp",
     "title": "apex-mcp (fork): Oracle APEX tools for AI clients",
     "summary": "My fork of an open-source MCP server that builds Oracle APEX 24.2 apps from an AI client (FastMCP, oracledb thin driver): made it work with a self-hosted Oracle database and ran a security audit that found two critical issues.",
@@ -196,6 +229,23 @@
     "featured": true,
     "detail": true,
     "problem": "Text in a narrative game changes until late, and every change can break a translation, a text box or a branch."
+  },
+  {
+    "id": "currio",
+    "title": "currio: study companion for a university degree (prototype)",
+    "summary": "Bilingual study companion for a Computer Science BSc curriculum: subject guides, quizzes, SM-2 flashcards, algorithm visualisations, progress tracking and a local RAG tutor. Fully self-hosted: Next.js 15, PostgreSQL with pgvector, Ollama. The code is private.",
+    "tags": [
+      "Next.js",
+      "React",
+      "PostgreSQL",
+      "pgvector",
+      "Ollama",
+      "RAG"
+    ],
+    "category": "software",
+    "links": {},
+    "featured": false,
+    "detail": true
   },
   {
     "id": "bar-project",

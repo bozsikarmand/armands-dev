@@ -102,6 +102,39 @@
     "problem": "Hogyan válaszolhat egy LLM élő adatbázisról úgy, hogy soha ne futtathasson tetszőleges SQL-t?"
   },
   {
+    "id": "openportal",
+    "title": "openportal: nyílt forrású low-code platform",
+    "summary": "APEX-stílusú, metaadat-vezérelt low-code platform nyílt alapokon: a motor PL/pgSQL PostgreSQL 16-ban, a FastAPI csak vékony HTTP-adapter, az oldalak a böngészőben, blokkszerkesztővel alakíthatók. Bérlőnkénti Row-Level Security, REST API, webhookok, workflow-k. A kód privát.",
+    "tags": [
+      "PostgreSQL",
+      "PL/pgSQL",
+      "FastAPI",
+      "Low-code",
+      "Row-Level Security"
+    ],
+    "category": "software",
+    "links": {},
+    "featured": false,
+    "detail": true,
+    "problem": "Megáll-e az Oracle APEX „minden az adatbázisban” felépítése egy licencköltség nélküli stacken?"
+  },
+  {
+    "id": "blockportal",
+    "title": "BlockPortal: blokkszerkesztős portál Oracle APEX-ben (prototípus)",
+    "summary": "Oracle APEX 26.2 portál, amelynek oldalai az appba épített, Gutenberg-stílusú blokkszerkesztővel készülnek: az oldalak sorok, egy PL/SQL-renderelő rajzolja ki őket, a felhasználó jóváhagyott blokkokból és lekérdezésekből választ, a verziók egy kattintással visszaállíthatók. A kód privát.",
+    "tags": [
+      "Oracle APEX",
+      "PL/SQL",
+      "Oracle 26ai",
+      "Low-code"
+    ],
+    "category": "software",
+    "links": {},
+    "featured": false,
+    "detail": true,
+    "problem": "Átalakíthatják-e az üzleti felhasználók az APEX-oldalakat úgy, hogy sosem írnak SQL-t vagy HTML-t?"
+  },
+  {
     "id": "apex-mcp",
     "title": "apex-mcp (fork): Oracle APEX-eszközök AI-klienseknek",
     "summary": "Egy nyílt forrású MCP-szerver forkja, amely AI-kliensből épít Oracle APEX 24.2 appokat (FastMCP, oracledb thin driver): saját üzemeltetésű Oracle-adatbázissal is működővé tettem, és biztonsági auditot végeztem, amely két kritikus hibát talált.",
@@ -196,6 +229,23 @@
     "featured": true,
     "detail": true,
     "problem": "Egy narratív játék szövege a végéig változik, és minden változás elronthat egy fordítást, egy szövegdobozt vagy egy ágat."
+  },
+  {
+    "id": "currio",
+    "title": "currio: tanulótárs egy egyetemi szakhoz (prototípus)",
+    "summary": "Kétnyelvű tanulótárs egy programtervező informatikus BSc tantervéhez: tárgyi útmutatók, kvízek, SM-2 tanulókártyák, algoritmus-vizualizációk, haladáskövetés és helyi RAG-tutor. Teljesen saját üzemeltetésű: Next.js 15, PostgreSQL pgvectorral, Ollama. A kód privát.",
+    "tags": [
+      "Next.js",
+      "React",
+      "PostgreSQL",
+      "pgvector",
+      "Ollama",
+      "RAG"
+    ],
+    "category": "software",
+    "links": {},
+    "featured": false,
+    "detail": true
   },
   {
     "id": "bar-project",
