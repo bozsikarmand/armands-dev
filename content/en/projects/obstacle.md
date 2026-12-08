@@ -15,7 +15,7 @@ with name entry. jQuery was allowed.
 ## What I built
 
 - **Canvas game loop** in plain JavaScript, with jQuery for the page around it.
-- **Player:** a Pac-Man-like figure.
+- **Player:** an orange ball with eyes.
 - **Controls:** W/A/S/D or the arrow keys.
 - **Levels:** three, with the current level shown on the canvas.
 - **Score and leaderboard:** collected boxes and deaths are counted; the name

@@ -16,7 +16,7 @@ ranglistával. A jQuery megengedett volt.
 
 - **Canvas-alapú játékciklus** sima JavaScriptben, a körülötte lévő oldalhoz
   jQuery.
-- **Játékos:** Pac-Man-szerű figura.
+- **Játékos:** szemes narancssárga golyó.
 - **Irányítás:** W/A/S/D vagy a nyilak.
 - **Pályák:** három, az aktuális pálya a canvason látszik.
 - **Pontszám és ranglista:** a játék számolja az összeszedett dobozokat és a
