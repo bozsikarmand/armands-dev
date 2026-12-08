@@ -1,9 +1,34 @@
+**English** · [Magyar](README.hu.md)
+
 # armands.dev
 
 Project portfolio of Armand Viktor Bozsik: <https://armands.dev>.
 Static [Hugo](https://gohugo.io) site (English default, Hungarian second) with
 project pages and client-side search, served by a Cloudflare Worker with static
 assets. The Worker (`worker.js`) only serves the language-aware 404 page.
+
+**Status:** active; first commit in 2019, latest changes in 2026.
+
+## Features
+
+- **Project pages:** 26 projects in each language under
+  `content/{en,hu}/projects/`, with cards from `data/{en,hu}/projects.json`
+  and a category filter (`static/assets/scripts/project-filter.js`).
+- **Search:** Hugo emits a per-language `searchindex.json` (custom
+  `SearchIndex` output format); the 404 page searches it with Fuse.js.
+- **Language-aware 404:** `worker.js` picks the language from the path
+  (`/en/`, `/hu/`) or, for root paths, from `Accept-Language`, and returns the
+  themed 404 page with status 404, without a redirect.
+- **Contact form:** posts to the armands.site Worker, protected by Cloudflare
+  Turnstile.
+- **3D extras:** a particle hero (`hero3d.js`) and laptop/phone mockups that
+  load only on click (`mockup-loader.js`), so they do not slow the first paint.
+  three.js is self-hosted under `static/assets/vendor/`.
+- **Security headers:** strict Content Security Policy (`script-src 'self'`,
+  no inline scripts), HSTS and related headers in `static/_headers`. The root
+  path redirects to `/en/` with a 301 (`static/_redirects`).
+- **Shared UI:** navigation, footer, icons (Iconoir) and the design layer come
+  from the [armands-ui](https://gitlab.com/bozsikarmand/armands-ui) submodule.
 
 ## Quick start for reviewers
 
@@ -73,3 +98,7 @@ Contributor notes for the whole armands ecosystem (in Hungarian) are in
 
 - **Code** (layouts, styles, scripts, configuration): MIT, see [LICENSE](LICENSE).
 - **Content** (texts under `content/`, photos, drawings, other media): all rights reserved by the respective authors; not covered by the MIT licence.
+
+## Author
+
+Armand Viktor Bozsik – <https://armands.dev>
