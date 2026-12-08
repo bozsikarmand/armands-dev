@@ -34,7 +34,7 @@
     ],
     "category": "software",
     "links": {
-      "repo": "https://gitlab.com/bozsikarmand/kesesfigyelo-laravel",
+      "repo": "https://gitlab.com/bozsikarmand/budapest-transit-delays-laravel",
       "live": "https://kesesfigyelo-laravel.armands.dev"
     },
     "featured": true,
@@ -54,7 +54,7 @@
     ],
     "category": "software",
     "links": {
-      "repo": "https://gitlab.com/bozsikarmand/kesesfigyelo-apex",
+      "repo": "https://gitlab.com/bozsikarmand/budapest-transit-delays-apex",
       "live": "https://kesesfigyelo-apex.armands.dev/ords/r/kfg/kesfig/"
     },
     "featured": true,
@@ -63,7 +63,7 @@
   },
   {
     "id": "kesesfigyelo-mcp",
-    "title": "kesesfigyelo-mcp",
+    "title": "kesesfigyelo-mcp: közlekedési adatok AI-asszisztenseknek",
     "summary": "Csak olvasó MCP-szerver (Python, FastMCP), amelyen keresztül az AI-kliensek, például a Claude, élő adatból válaszolnak a budapesti közlekedés megbízhatóságáról, kiértékelő rendszerrel eszközhasználó modellekhez: etalon kérdéssor, megalapozottság- és elutasítás-ellenőrzés, ingyenes Groq- és helyi Ollama-futtatás.",
     "tags": [
       "MCP",
@@ -74,11 +74,11 @@
     ],
     "category": "software",
     "links": {
-      "repo": "https://gitlab.com/bozsikarmand/kesesfigyelo-mcp",
+      "repo": "https://gitlab.com/bozsikarmand/budapest-transit-delays-mcp",
       "live": ""
     },
     "featured": true,
-    "detail": false,
+    "detail": true,
     "problem": "Hogyan válaszolhat egy AI-asszisztens élő adatból a budapesti közlekedés megbízhatóságáról, és mennyire jól használják ezt a különböző modellek?"
   },
   {
@@ -103,8 +103,8 @@
   },
   {
     "id": "apex-mcp",
-    "title": "apex-mcp",
-    "summary": "MCP-szerver 86 eszközzel Oracle APEX 24.2 appok építésére és módosítására AI-kliensből: appok, CRUD-oldalak, diagramok, hitelesítés, REST-végpontok. FastMCP, oracledb thin driver mTLS-en.",
+    "title": "apex-mcp (fork): Oracle APEX-eszközök AI-klienseknek",
+    "summary": "Egy nyílt forrású MCP-szerver forkja, amely AI-kliensből épít Oracle APEX 24.2 appokat (FastMCP, oracledb thin driver): saját üzemeltetésű Oracle-adatbázissal is működővé tettem, és biztonsági auditot végeztem, amely két kritikus hibát talált.",
     "tags": [
       "MCP",
       "Python",
@@ -116,13 +116,13 @@
       "repo": "https://gitlab.com/bozsikarmand/apex-mcp"
     },
     "featured": false,
-    "detail": false,
-    "problem": "Az APEX-appok építése sok kattintás az App Builderben; a rutinrészt egy AI-kliens is elvégezhetné."
+    "detail": true,
+    "problem": "Elvégezheti-e egy AI-kliens az APEX-munka rutinrészét, és elég biztonságos-e a szerver a futtatáshoz?"
   },
   {
     "id": "nexus",
     "title": "Nexus: moduláris üzleti platform (prototípus)",
-    "summary": "Prototípus platform önkéntesekkel és beosztásokkal dolgozó szervezeteknek: egy Laravel 12 + React 19 app (Reverb WebSocket, web push, munkaidő-nyilvántartás, GDPR-dokumentáció) átültetése moduláris, több bérlős Oracle APEX 26.1 appba RBAC-cal, MFA-val, valamint színházi, számlázási és állatszállítási modullal.",
+    "summary": "Prototípus platform önkéntesekkel és beosztásokkal dolgozó szervezeteknek: egy Laravel 12 + React 19 app (Reverb WebSocket) átköltöztetése moduláris, több bérlős, APEXlangban tárolt Oracle APEX-appba RBAC-cal, MFA-val, valamint beosztási, állatszállítási és számlázási modullal.",
     "tags": [
       "Oracle APEX",
       "APEXlang",
@@ -134,19 +134,20 @@
     "category": "software",
     "links": {},
     "featured": false,
-    "detail": false,
+    "detail": true,
     "problem": "Kiszolgálhat-e egy platform több kis szervezetet, mindegyiket saját modulokkal, felhasználókkal és szerepkörökkel?"
   },
   {
     "id": "plsql-deps",
-    "title": "plsql-deps",
-    "summary": "Függőség- és hatáselemzés Oracle PL/SQL-hez és APEX-hez: mely alprogramokat, APEX-komponenseket és ütemezett jobokat érint egy változás, az adatszótár, a PL/Scope és az APEX-export alapján. Python CLI Mermaid-, DOT- és HTML-kimenettel.",
+    "title": "plsql-deps: PL/SQL hatás- és SQL-injection-elemzés",
+    "summary": "Függőség-, hatás- és SQL-injection-elemzés Oracle PL/SQL-hez és APEX-hez: mely alprogramokat, APEX-komponenseket és ütemezett jobokat érint egy változás, és hol jut el felhasználói bemenet dinamikus SQL-ig. Python CLI Mermaid-, DOT-, HTML- és SARIF-kimenettel.",
     "tags": [
       "Oracle",
       "PL/SQL",
       "APEX",
       "PL/Scope",
-      "Python"
+      "Python",
+      "SARIF"
     ],
     "category": "software",
     "links": {
@@ -154,12 +155,12 @@
       "live": ""
     },
     "featured": true,
-    "detail": false,
+    "detail": true,
     "problem": "Mi romlik el egy PL/SQL-sémában és a ráépülő APEX-alkalmazásban, ha ezt megváltoztatom?"
   },
   {
     "id": "wispr-assist",
-    "title": "wispr-assist",
+    "title": "wispr-assist: ébresztőszó a Wispr Flow-hoz Linuxon",
     "summary": "Kéz nélküli diktálás Linuxon: offline ébresztőszó (openWakeWord) indítja a Wispr Flow-t egy virtuális uinput billentyűzeten át, csend-érzékelés állítja le, és a szöveget Enterrel elküldi a fókuszban lévő célappban. Waylanden is működik; systemd felhasználói szolgáltatásként fut.",
     "tags": [
       "Python",
@@ -173,7 +174,7 @@
       "repo": "https://gitlab.com/bozsikarmand/wispr-assist"
     },
     "featured": false,
-    "detail": false,
+    "detail": true,
     "problem": "Egy kódoló agentnek diktáláskor még mindig billentyűt kellett nyomni az indításhoz, leállításhoz és küldéshez."
   },
   {
@@ -232,7 +233,7 @@
       "live": "https://obstacle.armands.dev"
     },
     "featured": false,
-    "detail": false
+    "detail": true
   },
   {
     "id": "personal-sites",
@@ -278,8 +279,8 @@
   },
   {
     "id": "ambulanc",
-    "title": "Ambulanc: állatszállítás az Erdőmentőknek",
-    "summary": "Szakmai gyakorlat (2019) az Erdőmentők Alapítványnál: PHP és MySQL webalkalmazás a gondozott állatok szállításának szervezésére, később Laravelben újraépítve.",
+    "title": "Ambulanc: állatmentő szállítási app (szakmai gyakorlat)",
+    "summary": "Szakmai gyakorlat (2019) az Erdőmentők Alapítványnál: PHP és MySQL webalkalmazás a mentett vadállatok önkéntes szállításának szervezésére, átadóállomások közötti szakaszokban. 2021-ben elkezdtem Laravelben újraépíteni.",
     "tags": [
       "PHP",
       "MySQL",
@@ -291,7 +292,7 @@
       "repo": "https://gitlab.com/bozsikarmand/ambulanc"
     },
     "featured": false,
-    "detail": false,
+    "detail": true,
     "problem": "A mentett állatokat szállító önkénteseket kézzel kellett összehangolni."
   },
   {
@@ -308,7 +309,7 @@
     "category": "software",
     "links": {},
     "featured": false,
-    "detail": false
+    "detail": true
   },
   {
     "id": "vivace",
@@ -348,12 +349,12 @@
       "live": ""
     },
     "featured": true,
-    "detail": false
+    "detail": true
   },
   {
     "id": "oracle-apex-dev",
     "title": "Oracle APEX fejlesztői környezet",
-    "summary": "Konténerizált Oracle AI Database 26ai Free ORDS-szel, APEX-szel és SQLcl-lel PL/SQL- és APEX-fejlesztéshez: egy paranccsal indul, angol és magyar dokumentációval.",
+    "summary": "Konténerizált Oracle AI Database 26ai Free APEX 24.2-vel, ORDS-szel és SQLcl-lel PL/SQL- és APEX-fejlesztéshez: egyetlen telepítőszkript, angol és magyar dokumentáció.",
     "tags": [
       "Docker",
       "Oracle 26ai",
@@ -366,12 +367,12 @@
       "repo": "https://gitlab.com/bozsikarmand/oracle-apex-dev"
     },
     "featured": false,
-    "detail": false
+    "detail": true
   },
   {
     "id": "homelab-k3s",
-    "title": "Homelab Kubernetes cluster",
-    "summary": "Saját üzemeltetésű k3s klaszter GitOps folyamatos szállítással: minden szolgáltatás Gitben deklarálva, Argo CD automatikusan telepíti.",
+    "title": "Homelab Kubernetes-klaszter",
+    "summary": "Egycsomópontos k3s klaszter Argo CD-vel, a Homelab Orchestrator telepíti: rögzített, ellenőrzőösszeggel ellenőrzött verziók, titkosított lemez, Argo CD Cloudflare Access mögött; GitOps-kezelt Helm-kiadásként a Falco fut rajta.",
     "tags": [
       "k3s",
       "Kubernetes",
@@ -385,12 +386,13 @@
       "live": ""
     },
     "featured": false,
-    "detail": false
+    "detail": true,
+    "problem": "A Kubernetes-natív eszközöknek olyan klaszter kell, amelynek tartalma Gitben van deklarálva."
   },
   {
     "id": "selfhosted-gitlab",
     "title": "Saját üzemeltetésű GitLab",
-    "summary": "Privát GitLab-példány a család repóival, CI-runner-ekkel és container registry-vel: függetlenül a külső SaaS-októl.",
+    "summary": "GitLab CE container registryvel és két szétválasztott runnerrel, a Homelab Orchestrator telepíti: Keycloakos belépés, webes felület Cloudflare Access mögött, registry csak VPN-en, ütemezett mentés. Ezen fut az orchestrator CI-ja és képaláírása.",
     "tags": [
       "GitLab",
       "CI/CD",
@@ -403,13 +405,13 @@
       "live": ""
     },
     "featured": false,
-    "detail": false,
-    "problem": "A család repói, a CI és a container registry ne függjenek külső SaaS-tól."
+    "detail": true,
+    "problem": "A képépítés és az aláírás a saját kezemben lévő runnereken és kulcsokkal fusson."
   },
   {
     "id": "cloudflare-tunnels",
     "title": "Cloudflare Tunnel ingress",
-    "summary": "A homelab összes szolgáltatása Cloudflare Tunnellen keresztül érhető el biztonságosan: nyitott portok és publikus IP-k nélkül, Access-szabályozással.",
+    "summary": "A homelab webes felületei Cloudflare Tunnelen át érhetők el: nincs nyitott bejövő port, a DNS-rekordok a tunnelre mutatnak, minden admin felület előtt Cloudflare Access áll, minden más WireGuardon megy.",
     "tags": [
       "Cloudflare",
       "Zero Trust",
@@ -422,7 +424,7 @@
       "live": ""
     },
     "featured": false,
-    "detail": false,
+    "detail": true,
     "problem": "A homelab szolgáltatásainak nyitott portok és publikus IP nélkül kell elérhetőnek lenniük."
   }
 ]

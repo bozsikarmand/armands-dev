@@ -1,7 +1,7 @@
 [
   {
     "id": "kesesfigyelo-v3",
-    "title": "Késésfigyelő v3",
+    "title": "Késésfigyelő v3: Budapest transit delay tracker",
     "summary": "Real-time Budapest transit delay tracker: GTFS-RT feeds collected every minute on the Cloudflare free tier, Workers, D1, KV, R2, zero maintenance cost.",
     "tags": [
       "GTFS-RT",
@@ -34,7 +34,7 @@
     ],
     "category": "software",
     "links": {
-      "repo": "https://gitlab.com/bozsikarmand/kesesfigyelo-laravel",
+      "repo": "https://gitlab.com/bozsikarmand/budapest-transit-delays-laravel",
       "live": "https://kesesfigyelo-laravel.armands.dev"
     },
     "featured": true,
@@ -54,7 +54,7 @@
     ],
     "category": "software",
     "links": {
-      "repo": "https://gitlab.com/bozsikarmand/kesesfigyelo-apex",
+      "repo": "https://gitlab.com/bozsikarmand/budapest-transit-delays-apex",
       "live": "https://kesesfigyelo-apex.armands.dev/ords/r/kfg/kesfig/"
     },
     "featured": true,
@@ -63,7 +63,7 @@
   },
   {
     "id": "kesesfigyelo-mcp",
-    "title": "kesesfigyelo-mcp",
+    "title": "kesesfigyelo-mcp: Budapest transit data for AI assistants",
     "summary": "Read-only MCP server (Python, FastMCP) that lets AI clients such as Claude answer Budapest transit reliability questions from live data, with an evaluation harness for tool-using models: golden set, groundedness and refusal checks, free Groq and local Ollama runs.",
     "tags": [
       "MCP",
@@ -74,11 +74,11 @@
     ],
     "category": "software",
     "links": {
-      "repo": "https://gitlab.com/bozsikarmand/kesesfigyelo-mcp",
+      "repo": "https://gitlab.com/bozsikarmand/budapest-transit-delays-mcp",
       "live": ""
     },
     "featured": true,
-    "detail": false,
+    "detail": true,
     "problem": "How can an AI assistant answer Budapest transit reliability questions from live data, and how well do different models use it?"
   },
   {
@@ -103,8 +103,8 @@
   },
   {
     "id": "apex-mcp",
-    "title": "apex-mcp",
-    "summary": "MCP server with 86 tools for building and changing Oracle APEX 24.2 apps from an AI client: apps, CRUD pages, charts, auth schemes, REST endpoints. FastMCP, oracledb thin driver over mTLS.",
+    "title": "apex-mcp (fork): Oracle APEX tools for AI clients",
+    "summary": "My fork of an open-source MCP server that builds Oracle APEX 24.2 apps from an AI client (FastMCP, oracledb thin driver): made it work with a self-hosted Oracle database and ran a security audit that found two critical issues.",
     "tags": [
       "MCP",
       "Python",
@@ -116,13 +116,13 @@
       "repo": "https://gitlab.com/bozsikarmand/apex-mcp"
     },
     "featured": false,
-    "detail": false,
-    "problem": "Building APEX apps means many clicks in App Builder; an AI client could do the routine part."
+    "detail": true,
+    "problem": "Can an AI client do the routine part of APEX work, and is the server safe enough to run?"
   },
   {
     "id": "nexus",
     "title": "Nexus: modular business platform (prototype)",
-    "summary": "A prototype platform for organisations that run on volunteers and shifts: a Laravel 12 + React 19 app (Reverb WebSockets, web push, hours tracking, GDPR documents) migrated into a modular, multi-tenant Oracle APEX 26.1 app with RBAC, MFA and theatre, invoicing and animal-transport modules.",
+    "summary": "A prototype platform for organisations that run on volunteers and shifts: a Laravel 12 + React 19 app (Reverb WebSockets) being moved into a modular, multi-tenant Oracle APEX app kept in APEXlang, with RBAC, MFA and modules for staff rotas, animal transport and invoicing.",
     "tags": [
       "Oracle APEX",
       "APEXlang",
@@ -134,19 +134,20 @@
     "category": "software",
     "links": {},
     "featured": false,
-    "detail": false,
+    "detail": true,
     "problem": "Could one platform serve several small organisations, each with its own modules, users and roles?"
   },
   {
     "id": "plsql-deps",
-    "title": "plsql-deps",
-    "summary": "Dependency and impact analysis for Oracle PL/SQL and APEX: which subprograms, APEX components and scheduler jobs are affected by a change, from the data dictionary, PL/Scope and the APEX export. Python CLI with Mermaid, DOT and HTML output.",
+    "title": "plsql-deps: PL/SQL impact and SQL injection analysis",
+    "summary": "Dependency, impact and SQL injection analysis for Oracle PL/SQL and APEX: which subprograms, APEX components and scheduler jobs a change affects, and where user input reaches dynamic SQL. Python CLI with Mermaid, DOT, HTML and SARIF output.",
     "tags": [
       "Oracle",
       "PL/SQL",
       "APEX",
       "PL/Scope",
-      "Python"
+      "Python",
+      "SARIF"
     ],
     "category": "software",
     "links": {
@@ -154,12 +155,12 @@
       "live": ""
     },
     "featured": true,
-    "detail": false,
+    "detail": true,
     "problem": "What breaks in a PL/SQL schema and its APEX application if I change this?"
   },
   {
     "id": "wispr-assist",
-    "title": "wispr-assist",
+    "title": "wispr-assist: wake word for Wispr Flow on Linux",
     "summary": "Hands-free dictation on Linux: an offline wake word (openWakeWord) starts Wispr Flow through a virtual uinput keyboard, silence detection stops it, and the text is submitted with Enter in the focused target app. Works on Wayland; runs as a systemd user service.",
     "tags": [
       "Python",
@@ -173,7 +174,7 @@
       "repo": "https://gitlab.com/bozsikarmand/wispr-assist"
     },
     "featured": false,
-    "detail": false,
+    "detail": true,
     "problem": "Dictating into a coding agent still needed a key press to start, stop and submit."
   },
   {
@@ -232,7 +233,7 @@
       "live": "https://obstacle.armands.dev"
     },
     "featured": false,
-    "detail": false
+    "detail": true
   },
   {
     "id": "personal-sites",
@@ -278,8 +279,8 @@
   },
   {
     "id": "ambulanc",
-    "title": "Ambulanc: animal transport for Erdőmentők",
-    "summary": "Internship project (2019) for the Erdőmentők Foundation: a PHP and MySQL web app to organise the transport of the animals the foundation cares for, later rebuilt in Laravel.",
+    "title": "Ambulanc: wildlife rescue transport app (internship)",
+    "summary": "Internship project (2019) for the Erdőmentők Foundation: a PHP and MySQL web app to organise volunteer transport of rescued wild animals, in legs between handover stations. A Laravel rebuild was started in 2021.",
     "tags": [
       "PHP",
       "MySQL",
@@ -291,7 +292,7 @@
       "repo": "https://gitlab.com/bozsikarmand/ambulanc"
     },
     "featured": false,
-    "detail": false,
+    "detail": true,
     "problem": "Volunteers transporting rescued animals were coordinated by hand."
   },
   {
@@ -308,7 +309,7 @@
     "category": "software",
     "links": {},
     "featured": false,
-    "detail": false
+    "detail": true
   },
   {
     "id": "vivace",
@@ -333,7 +334,7 @@
   {
     "id": "homelab-orchestrator",
     "title": "Homelab Orchestrator",
-    "summary": "Self-hosted control plane that hardens hypervisor hosts and deploys services from a catalog of 349 definitions: OpenTofu on Proxmox, secrets in OpenBao, signed images and SBOMs in CI. Public architecture overview; the code is private.",
+    "summary": "Self-hosted control plane that hardens hypervisor hosts and deploys services from a catalogue of 349 definitions: OpenTofu on Proxmox, secrets in OpenBao, signed images and SBOMs in CI. Public architecture overview; the code is private.",
     "tags": [
       "TypeScript",
       "Proxmox",
@@ -348,12 +349,12 @@
       "live": ""
     },
     "featured": true,
-    "detail": false
+    "detail": true
   },
   {
     "id": "oracle-apex-dev",
     "title": "Oracle APEX developer environment",
-    "summary": "Containerised Oracle AI Database 26ai Free with ORDS, APEX and SQLcl for PL/SQL and APEX development: one command up, documented in English and Hungarian.",
+    "summary": "Containerised Oracle AI Database 26ai Free with APEX 24.2, ORDS and SQLcl for PL/SQL and APEX development: one install script, documented in English and Hungarian.",
     "tags": [
       "Docker",
       "Oracle 26ai",
@@ -366,12 +367,12 @@
       "repo": "https://gitlab.com/bozsikarmand/oracle-apex-dev"
     },
     "featured": false,
-    "detail": false
+    "detail": true
   },
   {
     "id": "homelab-k3s",
     "title": "Homelab Kubernetes cluster",
-    "summary": "Self-hosted k3s cluster with GitOps continuous delivery: every service declared in Git, deployed automatically by Argo CD.",
+    "summary": "Single-node k3s cluster with Argo CD, deployed by the Homelab Orchestrator: pinned, checksum-verified versions, encrypted disk, Argo CD behind Cloudflare Access; Falco runs on it as a GitOps-managed Helm release.",
     "tags": [
       "k3s",
       "Kubernetes",
@@ -385,12 +386,13 @@
       "live": ""
     },
     "featured": false,
-    "detail": false
+    "detail": true,
+    "problem": "Kubernetes-native tools need a cluster whose contents are declared in Git."
   },
   {
     "id": "selfhosted-gitlab",
     "title": "Self-hosted GitLab",
-    "summary": "Private GitLab instance running the family's repositories, CI runners and container registry: independent of external SaaS.",
+    "summary": "GitLab CE with a container registry and two separated runners, deployed by the Homelab Orchestrator: Keycloak sign-in, web UI behind Cloudflare Access, registry over VPN only, scheduled backups. The orchestrator's CI and image signing run on it.",
     "tags": [
       "GitLab",
       "CI/CD",
@@ -403,13 +405,13 @@
       "live": ""
     },
     "featured": false,
-    "detail": false,
-    "problem": "The family's repositories, CI and container registry should not depend on external SaaS."
+    "detail": true,
+    "problem": "Image builds and signing should run on runners and keys under my own control."
   },
   {
     "id": "cloudflare-tunnels",
     "title": "Cloudflare Tunnel ingress",
-    "summary": "All homelab services exposed securely through Cloudflare Tunnels: no open ports, no public IP exposure, Access policies on top.",
+    "summary": "Homelab web interfaces published through Cloudflare Tunnel: no open inbound ports, DNS records that point to the tunnel, Cloudflare Access in front of every admin UI, everything else over WireGuard.",
     "tags": [
       "Cloudflare",
       "Zero Trust",
@@ -422,7 +424,7 @@
       "live": ""
     },
     "featured": false,
-    "detail": false,
+    "detail": true,
     "problem": "Homelab services must be reachable without open ports or public IP exposure."
   }
 ]
