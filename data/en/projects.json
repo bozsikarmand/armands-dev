@@ -158,6 +158,25 @@
     "problem": "What breaks in a PL/SQL schema and its APEX application if I change this?"
   },
   {
+    "id": "wispr-assist",
+    "title": "wispr-assist",
+    "summary": "Hands-free dictation on Linux: an offline wake word (openWakeWord) starts Wispr Flow through a virtual uinput keyboard, silence detection stops it, and the text is submitted with Enter in the focused target app. Works on Wayland; runs as a systemd user service.",
+    "tags": [
+      "Python",
+      "openWakeWord",
+      "uinput",
+      "Wayland",
+      "systemd"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/wispr-assist"
+    },
+    "featured": false,
+    "detail": false,
+    "problem": "Dictating into a coding agent still needed a key press to start, stop and submit."
+  },
+  {
     "id": "narrative-pipeline",
     "title": "Narrative Pipeline",
     "summary": "Unity package that takes a narrative game's text from Ink script to a localised, tested build: stable line keys, PO round-trip, render checks, playthrough tests on every branch, with a playable WebGL demo.",

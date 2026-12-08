@@ -158,6 +158,25 @@
     "problem": "Mi romlik el egy PL/SQL-sémában és a ráépülő APEX-alkalmazásban, ha ezt megváltoztatom?"
   },
   {
+    "id": "wispr-assist",
+    "title": "wispr-assist",
+    "summary": "Kéz nélküli diktálás Linuxon: offline ébresztőszó (openWakeWord) indítja a Wispr Flow-t egy virtuális uinput billentyűzeten át, csend-érzékelés állítja le, és a szöveget Enterrel elküldi a fókuszban lévő célappban. Waylanden is működik; systemd felhasználói szolgáltatásként fut.",
+    "tags": [
+      "Python",
+      "openWakeWord",
+      "uinput",
+      "Wayland",
+      "systemd"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/wispr-assist"
+    },
+    "featured": false,
+    "detail": false,
+    "problem": "Egy kódoló agentnek diktáláskor még mindig billentyűt kellett nyomni az indításhoz, leállításhoz és küldéshez."
+  },
+  {
     "id": "narrative-pipeline",
     "title": "Narrative Pipeline",
     "summary": "Unity-csomag, amely egy narratív játék szövegét az Ink-forgatókönyvtől a lokalizált, tesztelt buildig viszi: stabil sorkulcsok, PO-kör, renderellenőrzés, végigjátszási tesztek minden ágon, játszható WebGL demóval.",
