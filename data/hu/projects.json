@@ -82,6 +82,26 @@
     "problem": "Hogyan válaszolhat egy AI-asszisztens élő adatból a budapesti közlekedés megbízhatóságáról, és mennyire jól használják ezt a különböző modellek?"
   },
   {
+    "id": "kesesfigyelo-n8n",
+    "title": "kesesfigyelo-n8n: késésriasztás n8n-workflow-ként",
+    "summary": "n8n-workflow, amely ntfy push-értesítést küld, ha a kiválasztott budapesti vonalak késnek, helyreállnak vagy BKK-közlemény érinti őket, a Késésfigyelő nyilvános API-ja alapján. A döntési logika a szerkesztőn kívül, egységtesztekkel; end-to-end teszt n8n-nel és ntfy-jal Dockerben.",
+    "tags": [
+      "n8n",
+      "JavaScript",
+      "ntfy",
+      "GTFS-RT",
+      "Docker"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://github.com/bozsikarmand/kesesfigyelo-n8n",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Hogyan értesülhetek a vonalam késéséről úgy, hogy nem kell egy dashboardot figyelnem?"
+  },
+  {
     "id": "gtfsrt-delays",
     "title": "gtfsrt-delays: a késésgyűjtő Go-portja",
     "summary": "Go-szolgáltatás, amely percenként gyűjti a GTFS Realtime feedeket, és vonalanként rögzíti a késéseket SQLite-ban, HTTP API-val és Prometheus-metrikákkal. Egy teljes budapesti pillanatképen egyezik a Cloudflare Worker kimenetével; a dekódere háromszor gyorsabb a generált bindingoknál.",
