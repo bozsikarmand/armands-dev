@@ -26,12 +26,12 @@ tickben folytatódik.
 
 | Erőforrás | Free limit | A v3 fogyasztása |
 |---|---|---|
-| Workers request | 100 000/nap | ~5–10k/nap |
-| Workers CPU | 10 ms/invocation | ~6–8 ms/perc, szeletelt parse |
-| D1 írás | 100 000 sor/nap | ~28k/nap (retencióval) |
-| D1 tárhely | 5 GB | ~150 MB, retencióval évekig |
-| KV írás | 100 000/nap | ~8k/nap |
-| R2 | 10 GB | 2 × 5,6 MB/nap, 7 napos lejárat |
+| Workers request | 100 000/nap | napi 1440 cron-futás + API (többnyire gyorsítótárból) |
+| Workers CPU | 10 ms/invocation | forgó mintavétel a nagy TripUpdates-feedeken; órás összesítés SQL-ben |
+| D1 írás | 100 000 sor/nap | ~45–50 ezer sor/nap (mérve) |
+| D1 tárhely | 500 MB/adatbázis | ~150 MB; a `line_day` évente ~4 MB-tal nő |
+| KV írás | 1000/nap | <100/nap |
+| KV olvasás | 100 000/nap | ~3 ezer/nap |
 
 ## Egy BKK-sajátosság, amit senki nem dokumentál
 

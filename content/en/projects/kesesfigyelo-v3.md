@@ -27,12 +27,12 @@ minute's tick.
 
 | Resource | Free limit | v3 usage |
 |---|---|---|
-| Workers requests | 100 000/day | ~5–10k/day |
-| Workers CPU | 10 ms/invocation | ~6–8 ms/min, sliced parse chain |
-| D1 writes | 100 000 rows/day | ~28k/day (with retention) |
-| D1 storage | 5 GB | ~150 MB, years with retention |
-| KV writes | 100 000/day | ~8k/day |
-| R2 | 10 GB | 2 × 5.6 MB/day, 7-day expiry |
+| Workers requests | 100,000/day | 1,440 cron runs/day + API (mostly served from cache) |
+| Workers CPU | 10 ms/invocation | rotating sampling on large TripUpdates feeds; hourly rollups in SQL |
+| D1 writes | 100,000 rows/day | ~45–50k rows/day (measured) |
+| D1 storage | 500 MB/database | ~150 MB; `line_day` grows ~4 MB/year |
+| KV writes | 1,000/day | <100/day |
+| KV reads | 100,000/day | ~3k/day |
 
 ## A BKK quirk nobody documents
 
