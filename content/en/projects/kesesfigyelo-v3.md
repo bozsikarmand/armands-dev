@@ -16,12 +16,17 @@ breaks down.
 - **v3**: Cloudflare-native: everything runs on the free tier, 0 Ft/month
   maintenance cost
 
-The collector philosophy survived every rewrite: raw layer + dedup + rebuild.
-Every minute the collector fetches the feeds, deduplicates by
-`feed_timestamp`, stores the raw payload in KV (3 h TTL) and batches the
-metadata into D1 (`fetch_log` + `heartbeat`). A sliced parse chain respects
-the 10 ms Workers CPU limit: on peak hours it simply continues in the next
-minute's tick.
+The collector philosophy survived every rewrite: deduplicate, keep a
+minute-level record, rebuild the statistics from it.
+
+Every minute the collector fetches the three feeds in parallel and skips
+repeats by their `feed_timestamp` (recorded in D1). It decodes them in memory;
+on large TripUpdates feeds it decodes a rotating sample of entities, so every
+run stays within the 10 ms Workers CPU limit. Trips without a scheduled time
+are resolved in the same minute from a static timetable artifact kept in KV.
+Each minute becomes one digest row in D1, written with the fetch log and the
+heartbeat; hourly and daily statistics are rolled up from the digests in SQL.
+Frequent writes go to D1, not KV, because KV allows only 1,000 writes a day.
 
 ## The free tier, pushed but not over
 

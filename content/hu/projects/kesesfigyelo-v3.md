@@ -15,12 +15,18 @@ mutatja meg: mikor és hol romlik el a menetrend.
 - **v3**: Cloudflare-native: minden a free tieren fut, 0 Ft/hó fenntartási
   költség
 
-A gyűjtő-szemlélet minden újraírást túlélt: nyers réteg + dedup + rebuild. A
-collector percenként letölti a feedeket, `feed_timestamp` alapján deduplikál,
-a nyers payloadot KV-ba teszi (3 óra TTL), a metaadatokat pedig D1-be
-batch-eli (`fetch_log` + `heartbeat`). A szeletelt parse-lánc tiszteli a
-10 ms-es Workers CPU-limitet: csúcsidőben egyszerűen a következő perces
-tickben folytatódik.
+A gyűjtő-szemlélet minden újraírást túlélt: deduplikálás, perces szintű
+nyilvántartás, és abból a statisztika újraépítése.
+
+A collector percenként párhuzamosan letölti a három feedet, és a
+`feed_timestamp` alapján (D1-ben nyilvántartva) kihagyja az ismétléseket. A
+feedeket memóriában dekódolja; a nagy TripUpdates-feedekből forgó mintát vesz,
+így minden futás belefér a 10 ms-es Workers CPU-limitbe. A menetrendi idő
+nélküli járatokat ugyanabban a percben oldja fel a KV-ban tárolt statikus
+menetrend-artifactból. Minden percből egy összesítő sor lesz a D1-ben, a
+letöltési naplóval és a heartbeattel együtt írva; az órás és napi statisztikát
+SQL-ben összesíti ezekből. A gyakori írások a D1-be mennek, nem a KV-ba, mert a
+KV naponta csak 1000 írást enged.
 
 ## A free tier kihasználva, de túl nem lépve
 
