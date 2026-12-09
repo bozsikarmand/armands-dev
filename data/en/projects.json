@@ -142,6 +142,26 @@
     "problem": "How can an LLM answer questions over a live database without ever being trusted to run arbitrary SQL?"
   },
   {
+    "id": "apex-altcha-plugin",
+    "title": "apex-altcha-plugin: proof-of-work CAPTCHA for Oracle APEX",
+    "summary": "Oracle APEX item plug-in that stops automated form submissions without a third-party service: the database issues and verifies signed SHA-256 puzzles (HMAC in plain SQL, no DBMS_CRYPTO grant), with replay protection. 29 PL/SQL tests in CI on Oracle 23ai Free.",
+    "tags": [
+      "Oracle APEX",
+      "PL/SQL",
+      "JavaScript",
+      "Security",
+      "Web Worker"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://github.com/bozsikarmand/apex-altcha-plugin",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Can an APEX form be protected from bots without sending visitor data to a CAPTCHA provider?"
+  },
+  {
     "id": "openportal",
     "title": "openportal: open-source low-code platform",
     "summary": "An APEX-style, metadata-driven low-code platform on open foundations: the engine is PL/pgSQL in PostgreSQL 16, FastAPI is a thin HTTP adapter, pages are edited in the browser with a block editor. Row-Level Security per tenant, REST API, webhooks, workflows. The code is private.",

@@ -142,6 +142,26 @@
     "problem": "Hogyan válaszolhat egy LLM élő adatbázisról úgy, hogy soha ne futtathasson tetszőleges SQL-t?"
   },
   {
+    "id": "apex-altcha-plugin",
+    "title": "apex-altcha-plugin: munkabizonyíték-alapú CAPTCHA Oracle APEX-hez",
+    "summary": "Oracle APEX elem-plugin, amely külső szolgáltatás nélkül állítja meg az automatikus űrlapbeküldéseket: az adatbázis aláírt SHA-256 feladványokat ad ki és ellenőriz (HMAC tiszta SQL-ben, DBMS_CRYPTO-jog nélkül), replay-védelemmel. 29 PL/SQL-teszt a CI-ban, Oracle 23ai Free-n.",
+    "tags": [
+      "Oracle APEX",
+      "PL/SQL",
+      "JavaScript",
+      "Biztonság",
+      "Web Worker"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://github.com/bozsikarmand/apex-altcha-plugin",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Védhető-e egy APEX-űrlap botok ellen úgy, hogy a látogató adatai nem kerülnek CAPTCHA-szolgáltatóhoz?"
+  },
+  {
     "id": "openportal",
     "title": "openportal: nyílt forrású low-code platform",
     "summary": "APEX-stílusú, metaadat-vezérelt low-code platform nyílt alapokon: a motor PL/pgSQL PostgreSQL 16-ban, a FastAPI csak vékony HTTP-adapter, az oldalak a böngészőben, blokkszerkesztővel alakíthatók. Bérlőnkénti Row-Level Security, REST API, webhookok, workflow-k. A kód privát.",
