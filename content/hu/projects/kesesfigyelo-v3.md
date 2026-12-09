@@ -6,7 +6,7 @@ url: /hu/projects/kesesfigyelo-v3/
 A budapesti közösségi közlekedés valós idejű késésfigyelője, egy projekt
 harmadik, immáron véglegesnek szánt megvalósítása. Percenként gyűjti a BKK
 GTFS-RT feedjeit (TripUpdates, VehiclePositions, Alerts), és per vonal
-mutatja meg: mikor és hol romlik el a menetrend.
+mutatja meg: mikor és hol késnek a járatok.
 
 ## Harmadszorra sikerül
 

@@ -6,8 +6,7 @@ url: /en/projects/kesesfigyelo-v3/
 A real-time delay tracker for Budapest's public transit, the third
 incarnation of a project that keeps coming back better. It collects the BKK
 GTFS-RT feeds (TripUpdates, VehiclePositions, Alerts) every minute and turns
-them into per-line delay statistics: which line, when, and where the schedule
-breaks down.
+them into per-line delay statistics: which lines run late, when and where.
 
 ## Third time's the charm
 
