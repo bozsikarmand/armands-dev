@@ -82,6 +82,26 @@
     "problem": "How can an AI assistant answer Budapest transit reliability questions from live data, and how well do different models use it?"
   },
   {
+    "id": "gtfsrt-delays",
+    "title": "gtfsrt-delays: Go port of the transit delay collector",
+    "summary": "Go service that collects GTFS Realtime feeds every minute and records per-route delays in SQLite, with an HTTP API and Prometheus metrics. Matches the Cloudflare Worker's output on a full Budapest snapshot; its decoder is three times faster than the generated bindings.",
+    "tags": [
+      "Go",
+      "GTFS-RT",
+      "SQLite",
+      "Prometheus",
+      "Docker"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/gtfsrt-delays",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "What does the Worker collector look like without the free tier's limits, and does it still give the same numbers?"
+  },
+  {
     "id": "mcp-grounded-evals",
     "title": "mcp-grounded-evals: grounded evals for MCP servers",
     "summary": "Python package and CLI that tests how well an LLM uses an MCP server: tool choice, arguments and facts are checked against recorded data, with groundedness, refusal, \"not found\" and language checks. Works with any OpenAI-compatible endpoint; published on PyPI.",

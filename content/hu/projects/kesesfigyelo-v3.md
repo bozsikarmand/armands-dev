@@ -41,6 +41,12 @@ mező). A késés ezért: *becsült indulás − menetrendi indulás*, ahol a
 trip-horgonyt a statikus GTFS-hez igazítva oldja fel a resolver; offline
 teszten 99,8%-os feloldással.
 
+## Go-port
+
+A [gtfsrt-delays](/hu/projects/gtfsrt-delays/) ugyanez a gyűjtő folyamatosan
+futó Go-szolgáltatásként, az ingyenes csomag korlátai nélkül; a tesztek
+ellenőrzik, hogy a kettő ugyanazokat a számokat adja.
+
 ## Élőben
 
 A collector státuszoldala már él: percdoboz, üzemidő, top késett vonalak;

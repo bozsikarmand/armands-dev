@@ -82,6 +82,26 @@
     "problem": "Hogyan válaszolhat egy AI-asszisztens élő adatból a budapesti közlekedés megbízhatóságáról, és mennyire jól használják ezt a különböző modellek?"
   },
   {
+    "id": "gtfsrt-delays",
+    "title": "gtfsrt-delays: a késésgyűjtő Go-portja",
+    "summary": "Go-szolgáltatás, amely percenként gyűjti a GTFS Realtime feedeket, és vonalanként rögzíti a késéseket SQLite-ban, HTTP API-val és Prometheus-metrikákkal. Egy teljes budapesti pillanatképen egyezik a Cloudflare Worker kimenetével; a dekódere háromszor gyorsabb a generált bindingoknál.",
+    "tags": [
+      "Go",
+      "GTFS-RT",
+      "SQLite",
+      "Prometheus",
+      "Docker"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/gtfsrt-delays",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Hogyan néz ki a Worker-gyűjtő az ingyenes csomag korlátai nélkül, és ugyanazokat a számokat adja-e?"
+  },
+  {
     "id": "mcp-grounded-evals",
     "title": "mcp-grounded-evals: adatra épülő kiértékelés MCP-szerverekhez",
     "summary": "Python-csomag és parancssori eszköz, amely azt méri, mennyire jól használ egy LLM egy MCP-szervert: az eszközválasztást, az argumentumokat és a tényeket rögzített adatokhoz méri, megalapozottság-, elutasítás-, „nem található”- és nyelvellenőrzéssel. Bármely OpenAI-kompatibilis végponttal működik; a PyPI-n elérhető.",

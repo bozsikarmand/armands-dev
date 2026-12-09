@@ -42,6 +42,12 @@ stop-time-updates carry a schedule anchor (in the realcity extension, field
 departure*, resolving trip anchors against the static GTFS feed. The
 offline-tested resolver solves 99.8% of trips.
 
+## Go port
+
+[gtfsrt-delays](/en/projects/gtfsrt-delays/) is the same collector as a
+long-running Go service, without the free-tier limits; tests check that both
+give the same numbers.
+
 ## Live
 
 The collector's status page is already live with per-minute uptime boxes and
