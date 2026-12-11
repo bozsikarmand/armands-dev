@@ -102,6 +102,26 @@
     "problem": "Hogyan értesülhetek a vonalam késéséről úgy, hogy nem kell egy dashboardot figyelnem?"
   },
   {
+    "id": "kesesfigyelo-wp",
+    "title": "kesesfigyelo-wp: vonalpontosság WordPress-pluginként",
+    "summary": "WordPress-plugin Gutenberg-blokkokkal, shortcode-okkal és WP-CLI-parancsokkal, amelyek a Késésfigyelő nyilvános API-jából mutatják a budapesti vonalak pontosságát. Szerveroldali renderelés, az utolsó jó adatot megtartó transient-gyorsítótár, magyar fordítás; PHPUnit PHP 8.1–8.4 alatt, WordPress Coding Standards és hibátlan Plugin Check.",
+    "tags": [
+      "WordPress",
+      "PHP",
+      "Gutenberg",
+      "WP-CLI",
+      "GTFS-RT"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://github.com/bozsikarmand/kesesfigyelo-wp",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Hogyan tehetem ki egy WordPress-oldalra a vonalak élő pontosságát úgy, hogy a látogatók böngészője ne hívjon külső API-t?"
+  },
+  {
     "id": "gtfsrt-delays",
     "title": "gtfsrt-delays: a késésgyűjtő Go-portja",
     "summary": "Go-szolgáltatás, amely percenként gyűjti a GTFS Realtime feedeket, és vonalanként rögzíti a késéseket SQLite-ban, HTTP API-val és Prometheus-metrikákkal. Egy teljes budapesti pillanatképen egyezik a Cloudflare Worker kimenetével; a dekódere háromszor gyorsabb a generált bindingoknál.",

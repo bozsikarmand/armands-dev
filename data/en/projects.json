@@ -102,6 +102,26 @@
     "problem": "How do I get told when my line runs late, without watching a dashboard?"
   },
   {
+    "id": "kesesfigyelo-wp",
+    "title": "kesesfigyelo-wp: transit reliability as a WordPress plugin",
+    "summary": "WordPress plugin with Gutenberg blocks, shortcodes and WP-CLI commands that show how punctual Budapest lines are, from the public Késésfigyelő API. Server-side rendering, a transient cache that keeps the last good copy, Hungarian translation; PHPUnit on PHP 8.1–8.4, WordPress Coding Standards and a clean Plugin Check.",
+    "tags": [
+      "WordPress",
+      "PHP",
+      "Gutenberg",
+      "WP-CLI",
+      "GTFS-RT"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://github.com/bozsikarmand/kesesfigyelo-wp",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "How do I put live line reliability on a WordPress site without making visitors' browsers call a third-party API?"
+  },
+  {
     "id": "gtfsrt-delays",
     "title": "gtfsrt-delays: Go port of the transit delay collector",
     "summary": "Go service that collects GTFS Realtime feeds every minute and records per-route delays in SQLite, with an HTTP API and Prometheus metrics. Matches the Cloudflare Worker's output on a full Budapest snapshot; its decoder is three times faster than the generated bindings.",
