@@ -6,7 +6,7 @@ url: /hu/projects/gtfsrt-delays/
 Go-szolgáltatás, amely percenként letölti a GTFS Realtime feedeket, és
 vonalanként rögzíti a késéseket. A perces és órás statisztikákat SQLite-ban
 tárolja, HTTP-n szolgálja ki, és Prometheus-metrikákat ad. A
-[Késésfigyelő v3](/hu/projects/kesesfigyelo-v3/) gyűjtőjének portja; az
+[Késésfigyelő v3](/hu/projects/budapest-transit-delays-v3/) gyűjtőjének portja; az
 eredeti Cloudflare Workerként fut.
 
 ## Miért port

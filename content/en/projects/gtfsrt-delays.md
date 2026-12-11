@@ -6,7 +6,7 @@ url: /en/projects/gtfsrt-delays/
 A Go service that downloads GTFS Realtime feeds every minute and records how
 late each route runs. It stores per-minute and per-hour statistics in SQLite
 and serves them over HTTP, with Prometheus metrics. It is a port of the
-[Késésfigyelő v3](/en/projects/kesesfigyelo-v3/) collector, which runs as a
+[Késésfigyelő v3](/en/projects/budapest-transit-delays-v3/) collector, which runs as a
 Cloudflare Worker.
 
 ## Why a port

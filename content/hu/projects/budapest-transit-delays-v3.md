@@ -1,7 +1,7 @@
 ---
 title: "Késésfigyelő v3"
 type: projects
-url: /hu/projects/kesesfigyelo-v3/
+url: /hu/projects/budapest-transit-delays-v3/
 ---
 A budapesti közösségi közlekedés valós idejű késésfigyelője, egy projekt
 harmadik, immáron véglegesnek szánt megvalósítása. Percenként gyűjti a BKK

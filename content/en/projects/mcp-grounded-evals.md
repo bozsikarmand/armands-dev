@@ -60,7 +60,7 @@ instead of saying the city does not exist.
 
 ## First user
 
-The evaluation of [kesesfigyelo-mcp](/en/projects/kesesfigyelo-mcp/) began as
+The evaluation of [budapest-transit-delays-mcp](/en/projects/budapest-transit-delays-mcp/) began as
 a project-specific harness and became this package. That repository now keeps
 only its golden set (46 cases), a suite file and a plugin. Rescoring its stored
 results gives the same scores as the original harness.

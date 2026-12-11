@@ -1,7 +1,7 @@
 ---
 title: "Késésfigyelő v3"
 type: projects
-url: /en/projects/kesesfigyelo-v3/
+url: /en/projects/budapest-transit-delays-v3/
 ---
 A real-time delay tracker for Budapest's public transit, the third
 incarnation of a project that keeps coming back better. It collects the BKK

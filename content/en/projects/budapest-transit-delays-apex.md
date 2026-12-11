@@ -1,7 +1,7 @@
 ---
 title: "Késésfigyelő: Oracle APEX edition"
 type: projects
-url: /en/projects/kesesfigyelo-apex/
+url: /en/projects/budapest-transit-delays-apex/
 ---
 The Budapest transit delay tracker built so that everything runs inside one
 Oracle 26ai database: the collector, the processing, the storage and the web
@@ -48,5 +48,5 @@ over the live data.
   26.2) with synthetic demo data and no external calls.
 
 The Laravel version of the same project is the subject of the
-[accessibility case study](/en/projects/kesesfigyelo-a11y/); the Cloudflare
-version is [Késésfigyelő v3](/en/projects/kesesfigyelo-v3/).
+[accessibility case study](/en/projects/budapest-transit-delays-a11y/); the Cloudflare
+version is [Késésfigyelő v3](/en/projects/budapest-transit-delays-v3/).

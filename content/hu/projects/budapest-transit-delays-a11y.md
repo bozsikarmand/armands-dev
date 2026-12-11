@@ -1,7 +1,7 @@
 ---
 title: "Késésfigyelő: akadálymentességi esettanulmány"
 type: projects
-url: /hu/projects/kesesfigyelo-a11y/
+url: /hu/projects/budapest-transit-delays-a11y/
 ---
 A Késésfigyelő v2 webalkalmazás (Laravel, 9 oldal, Chart.js-diagramok,
 Leaflet-térkép és AI-asszisztens) akadálymentességi auditja és javítása. A cél

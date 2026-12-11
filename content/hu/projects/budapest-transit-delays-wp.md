@@ -1,14 +1,14 @@
 ---
 title: "budapest-transit-delays-wp"
 type: projects
-url: /hu/projects/kesesfigyelo-wp/
+url: /hu/projects/budapest-transit-delays-wp/
 ---
 WordPress-plugin, amely megmutatja, mennyire pontosak a budapesti közösségi
-közlekedés vonalai. A [Késésfigyelő v3](/hu/projects/kesesfigyelo-v3/)
+közlekedés vonalai. A [Késésfigyelő v3](/hu/projects/budapest-transit-delays-v3/)
 nyilvános API-ját olvassa, és két blokkot ad: egyet egy vonalhoz, egyet a
 teljes hálózathoz.
 
-![Az áttekintő blokk, egy villamos- és egy buszvonal egy WordPress-oldalon](/assets/images/projects/kesesfigyelo-wp.webp)
+![Az áttekintő blokk, egy villamos- és egy buszvonal egy WordPress-oldalon](/assets/images/projects/budapest-transit-delays-wp.webp)
 
 ## Mit mutat
 

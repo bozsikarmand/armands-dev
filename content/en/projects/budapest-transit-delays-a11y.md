@@ -1,7 +1,7 @@
 ---
 title: "Késésfigyelő: accessibility case study"
 type: projects
-url: /en/projects/kesesfigyelo-a11y/
+url: /en/projects/budapest-transit-delays-a11y/
 ---
 An accessibility audit and remediation of the Késésfigyelő v2 web application
 (Laravel, 9 pages, Chart.js charts, a Leaflet map and an AI assistant). The

@@ -21,7 +21,7 @@ APEX-alkalmazás és az ütemezett jobok**. A plsql-deps mindkettőt hozzáteszi
 | `DBA_SCHEDULER_JOBS` | job alprogramot futtat |
 | APEX-export | oldal, folyamat vagy régió objektumra hivatkozik |
 
-A [Késésfigyelő APEX-változat](/hu/projects/kesesfigyelo-apex/) sémáján (14
+A [Késésfigyelő APEX-változat](/hu/projects/budapest-transit-delays-apex/) sémáján (14
 csomag, 28 tábla, 9 nézet, 9 ütemezett job, 12 oldalas APEX-app) egy tábla
 módosítása 13 egységet érint; csak az objektumszintű függőségek alapján 27
 lenne.

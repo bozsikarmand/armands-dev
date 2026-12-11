@@ -21,7 +21,7 @@ scheduler jobs reference**. plsql-deps adds both:
 | `DBA_SCHEDULER_JOBS` | job runs a subprogram |
 | APEX export | page, process or region references an object |
 
-On the [Késésfigyelő APEX edition](/en/projects/kesesfigyelo-apex/) schema
+On the [Késésfigyelő APEX edition](/en/projects/budapest-transit-delays-apex/) schema
 (14 packages, 28 tables, 9 views, 9 scheduler jobs, a 12-page APEX app),
 changing one table affects 13 units; object-level dependencies alone would
 report 27.

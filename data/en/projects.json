@@ -1,6 +1,6 @@
 [
   {
-    "id": "kesesfigyelo-v3",
+    "id": "budapest-transit-delays-v3",
     "title": "Késésfigyelő v3: Budapest transit delay tracker",
     "summary": "Real-time Budapest transit delay tracker: GTFS-RT feeds collected every minute on the Cloudflare free tier, Workers, D1, KV, R2, zero maintenance cost.",
     "tags": [
@@ -21,7 +21,7 @@
     "problem": "Which Budapest transit line runs late, when, and where does the schedule break down?"
   },
   {
-    "id": "kesesfigyelo-a11y",
+    "id": "budapest-transit-delays-a11y",
     "title": "Késésfigyelő: accessibility case study",
     "summary": "WCAG 2.2 AA audit and remediation of a 9-page Laravel transit app: from 1126 serious axe issues to 0 on the live site, guarded by axe-core and keyboard tests in CI.",
     "tags": [
@@ -42,7 +42,7 @@
     "problem": "The Késésfigyelő web app had to meet WCAG 2.2 AA on every page, in both themes, and keep it on every push."
   },
   {
-    "id": "kesesfigyelo-apex",
+    "id": "budapest-transit-delays-apex",
     "title": "Késésfigyelő: Oracle APEX edition",
     "summary": "The transit delay tracker running entirely inside an Oracle 26ai database: DBMS_SCHEDULER and UTL_HTTP collector, a PL/SQL protobuf decoder, hourly reliability metrics and a 9-page APEX app with an AI assistant.",
     "tags": [
@@ -62,8 +62,8 @@
     "problem": "Can a minute-level data pipeline run with no application server at all, only the database?"
   },
   {
-    "id": "kesesfigyelo-mcp",
-    "title": "kesesfigyelo-mcp: Budapest transit data for AI assistants",
+    "id": "budapest-transit-delays-mcp",
+    "title": "budapest-transit-delays-mcp: Budapest transit data for AI assistants",
     "summary": "Read-only MCP server (Python, FastMCP) that lets AI clients such as Claude answer Budapest transit reliability questions from live data, with an evaluation harness for tool-using models: golden set, groundedness and refusal checks, free Groq and local Ollama runs.",
     "tags": [
       "MCP",
@@ -82,8 +82,8 @@
     "problem": "How can an AI assistant answer Budapest transit reliability questions from live data, and how well do different models use it?"
   },
   {
-    "id": "kesesfigyelo-n8n",
-    "title": "kesesfigyelo-n8n: delay alerts as an n8n workflow",
+    "id": "budapest-transit-delays-n8n",
+    "title": "budapest-transit-delays-n8n: delay alerts as an n8n workflow",
     "summary": "n8n workflow that sends ntfy push alerts when chosen Budapest routes run late, recover or get a BKK notice, using the public Késésfigyelő API. Decision logic unit-tested outside the editor; end-to-end test with n8n and ntfy in Docker.",
     "tags": [
       "n8n",
@@ -102,7 +102,7 @@
     "problem": "How do I get told when my line runs late, without watching a dashboard?"
   },
   {
-    "id": "kesesfigyelo-wp",
+    "id": "budapest-transit-delays-wp",
     "title": "budapest-transit-delays-wp: transit reliability as a WordPress plugin",
     "summary": "WordPress plugin with Gutenberg blocks, shortcodes and WP-CLI commands that show how punctual Budapest lines are, from the public Késésfigyelő API. Server-side rendering, a transient cache that keeps the last good copy, Hungarian translation; PHPUnit on PHP 8.1–8.4, WordPress Coding Standards and a clean Plugin Check.",
     "tags": [

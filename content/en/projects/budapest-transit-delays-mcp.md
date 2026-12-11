@@ -1,7 +1,7 @@
 ---
-title: "kesesfigyelo-mcp"
+title: "budapest-transit-delays-mcp"
 type: projects
-url: /en/projects/kesesfigyelo-mcp/
+url: /en/projects/budapest-transit-delays-mcp/
 ---
 A read-only MCP server that lets an AI assistant answer questions about how
 reliable Budapest public transport is, from live data. It comes with an
@@ -9,7 +9,7 @@ evaluation harness that measures how well different models use it.
 
 ## Where the data comes from
 
-The data is collected by [Késésfigyelő v3](/en/projects/kesesfigyelo-v3/),
+The data is collected by [Késésfigyelő v3](/en/projects/budapest-transit-delays-v3/),
 which reads the BKK GTFS-Realtime feeds every minute and aggregates delays per
 line, hour and day. The MCP server only calls Késésfigyelő's public JSON API.
 It needs no database access, no account and no key.

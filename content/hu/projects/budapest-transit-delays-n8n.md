@@ -1,12 +1,12 @@
 ---
-title: "kesesfigyelo-n8n"
+title: "budapest-transit-delays-n8n"
 type: projects
-url: /hu/projects/kesesfigyelo-n8n/
+url: /hu/projects/budapest-transit-delays-n8n/
 ---
 n8n-workflow, amely figyeli a kiválasztott budapesti vonalakat, és
 [ntfy](https://ntfy.sh)-n keresztül push-értesítést küld, ha késnek, ha
 helyreállnak, és ha BKK-közlemény érinti őket. Az adatok a
-[Késésfigyelő v3](/hu/projects/kesesfigyelo-v3/) nyilvános API-jából jönnek.
+[Késésfigyelő v3](/hu/projects/budapest-transit-delays-v3/) nyilvános API-jából jönnek.
 
 ## Működés
 

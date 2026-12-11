@@ -1,6 +1,6 @@
 [
   {
-    "id": "kesesfigyelo-v3",
+    "id": "budapest-transit-delays-v3",
     "title": "Késésfigyelő v3",
     "summary": "Budapesti közösségi közlekedés valós idejű késésfigyelője: GTFS-RT feedek percenkénti gyűjtése a Cloudflare free tieren, Workers, D1, KV, R2, nulla fenntartási költség.",
     "tags": [
@@ -21,7 +21,7 @@
     "problem": "Melyik budapesti járat késik, mikor, és hol borul fel a menetrend?"
   },
   {
-    "id": "kesesfigyelo-a11y",
+    "id": "budapest-transit-delays-a11y",
     "title": "Késésfigyelő: akadálymentességi esettanulmány",
     "summary": "Egy 9 oldalas Laravel-alkalmazás WCAG 2.2 AA auditja és javítása: az élő oldalon 1126 súlyos axe-hibából 0 lett, a CI-ban axe-core és billentyűzetes teszt őrzi.",
     "tags": [
@@ -42,7 +42,7 @@
     "problem": "A Késésfigyelő webalkalmazásnak minden oldalon, mindkét témában teljesítenie kellett a WCAG 2.2 AA-t, és ezt minden pushnál meg kell tartania."
   },
   {
-    "id": "kesesfigyelo-apex",
+    "id": "budapest-transit-delays-apex",
     "title": "Késésfigyelő: Oracle APEX-változat",
     "summary": "A közlekedési késésfigyelő teljesen egy Oracle 26ai adatbázison belül: DBMS_SCHEDULER és UTL_HTTP gyűjtő, PL/SQL protobuf-dekóder, óránkénti megbízhatósági mutatók és 9 oldalas APEX-app AI-asszisztenssel.",
     "tags": [
@@ -62,8 +62,8 @@
     "problem": "Futhat-e egy percenkénti adatpipeline alkalmazásszerver nélkül, csak az adatbázisban?"
   },
   {
-    "id": "kesesfigyelo-mcp",
-    "title": "kesesfigyelo-mcp: közlekedési adatok AI-asszisztenseknek",
+    "id": "budapest-transit-delays-mcp",
+    "title": "budapest-transit-delays-mcp: közlekedési adatok AI-asszisztenseknek",
     "summary": "Csak olvasó MCP-szerver (Python, FastMCP), amelyen keresztül az AI-kliensek, például a Claude, élő adatból válaszolnak a budapesti közlekedés megbízhatóságáról, kiértékelő rendszerrel eszközhasználó modellekhez: etalon kérdéssor, megalapozottság- és elutasítás-ellenőrzés, ingyenes Groq- és helyi Ollama-futtatás.",
     "tags": [
       "MCP",
@@ -82,8 +82,8 @@
     "problem": "Hogyan válaszolhat egy AI-asszisztens élő adatból a budapesti közlekedés megbízhatóságáról, és mennyire jól használják ezt a különböző modellek?"
   },
   {
-    "id": "kesesfigyelo-n8n",
-    "title": "kesesfigyelo-n8n: késésriasztás n8n-workflow-ként",
+    "id": "budapest-transit-delays-n8n",
+    "title": "budapest-transit-delays-n8n: késésriasztás n8n-workflow-ként",
     "summary": "n8n-workflow, amely ntfy push-értesítést küld, ha a kiválasztott budapesti vonalak késnek, helyreállnak vagy BKK-közlemény érinti őket, a Késésfigyelő nyilvános API-ja alapján. A döntési logika a szerkesztőn kívül, egységtesztekkel; end-to-end teszt n8n-nel és ntfy-jal Dockerben.",
     "tags": [
       "n8n",
@@ -102,7 +102,7 @@
     "problem": "Hogyan értesülhetek a vonalam késéséről úgy, hogy nem kell egy dashboardot figyelnem?"
   },
   {
-    "id": "kesesfigyelo-wp",
+    "id": "budapest-transit-delays-wp",
     "title": "budapest-transit-delays-wp: vonalpontosság WordPress-pluginként",
     "summary": "WordPress-plugin Gutenberg-blokkokkal, shortcode-okkal és WP-CLI-parancsokkal, amelyek a Késésfigyelő nyilvános API-jából mutatják a budapesti vonalak pontosságát. Szerveroldali renderelés, az utolsó jó adatot megtartó transient-gyorsítótár, magyar fordítás; PHPUnit PHP 8.1–8.4 alatt, WordPress Coding Standards és hibátlan Plugin Check.",
     "tags": [

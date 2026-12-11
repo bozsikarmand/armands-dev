@@ -1,7 +1,7 @@
 ---
-title: "kesesfigyelo-mcp"
+title: "budapest-transit-delays-mcp"
 type: projects
-url: /hu/projects/kesesfigyelo-mcp/
+url: /hu/projects/budapest-transit-delays-mcp/
 ---
 Csak olvasó MCP-szerver, amelyen keresztül egy AI-asszisztens élő adatból
 válaszol arra, mennyire megbízható a budapesti közösségi közlekedés. Kiértékelő
@@ -10,7 +10,7 @@ különböző modellek.
 
 ## Honnan jön az adat
 
-Az adatot a [Késésfigyelő v3](/hu/projects/kesesfigyelo-v3/) gyűjti: percenként
+Az adatot a [Késésfigyelő v3](/hu/projects/budapest-transit-delays-v3/) gyűjti: percenként
 olvassa a BKK GTFS-Realtime feedjeit, és vonalanként, óránként és naponként
 összesíti a késéseket. Az MCP-szerver csak a Késésfigyelő nyilvános JSON
 API-ját hívja. Nem kell hozzá adatbázis-hozzáférés, fiók vagy kulcs.

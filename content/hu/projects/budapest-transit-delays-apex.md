@@ -1,7 +1,7 @@
 ---
 title: "Késésfigyelő: Oracle APEX-változat"
 type: projects
-url: /hu/projects/kesesfigyelo-apex/
+url: /hu/projects/budapest-transit-delays-apex/
 ---
 A budapesti közösségi közlekedés késésfigyelője úgy építve, hogy minden egyetlen
 Oracle 26ai adatbázison belül fusson: a gyűjtő, a feldolgozás, az adattárolás
@@ -48,5 +48,5 @@ naptár, adatminőség és mások), és egy AI-asszisztens válaszol az élő ad
   APEX 26.2) szintetikus demóadattal, külső hívások nélkül.
 
 Ugyanennek a projektnek a Laravel-változata az
-[akadálymentességi esettanulmány](/hu/projects/kesesfigyelo-a11y/) tárgya; a
-Cloudflare-változat a [Késésfigyelő v3](/hu/projects/kesesfigyelo-v3/).
+[akadálymentességi esettanulmány](/hu/projects/budapest-transit-delays-a11y/) tárgya; a
+Cloudflare-változat a [Késésfigyelő v3](/hu/projects/budapest-transit-delays-v3/).

@@ -61,7 +61,7 @@ mondják, nincs adat, ahelyett hogy jeleznék, hogy a város nem létezik.
 
 ## Első felhasználó
 
-A [kesesfigyelo-mcp](/hu/projects/kesesfigyelo-mcp/) kiértékelése
+A [budapest-transit-delays-mcp](/hu/projects/budapest-transit-delays-mcp/) kiértékelése
 projektspecifikus eszközként indult, és ebből lett ez a csomag. Abban a
 repóban már csak az etalon kérdéssor (46 eset), egy suite-fájl és egy plugin
 maradt. A tárolt eredmények újrapontozása ugyanazt adja, mint az eredeti
