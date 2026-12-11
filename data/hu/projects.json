@@ -162,6 +162,26 @@
     "problem": "Hogyan dönthető el LLM-bíró nélkül, hogy egy modell az MCP-szerverem adataiból válaszol-e?"
   },
   {
+    "id": "pentest-triage",
+    "title": "pentest-triage: LLM-alapú osztályozás szkennerkimenethez és pentestjelentésekhez",
+    "summary": "Python parancssori eszköz és MCP-szerver, amely a ZAP, Nuclei, Semgrep, Trivy és SARIF találatait a kézi pentestjelentésekkel együtt csoportosítja, és LLM-mel választja szét a valós hibákat a zajtól. A bizonyítéknak idéznie kell a szkennelést, a CVSS-pontszámot a modell vektorából számolja, és minden eredményt címkézett Juice Shop- és DVWA-laborban mér.",
+    "tags": [
+      "Security",
+      "LLM evaluation",
+      "Python",
+      "MCP",
+      "CVSS"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/pentest-triage",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Csökkentheti-e egy modell a szkennerzajt úgy, hogy valós sérülékenységet ne rejtsen el, és honnan tudom ezt?"
+  },
+  {
     "id": "ai-db-insights",
     "title": "AI Database Insights",
     "summary": "Oracle APEX-app: természetes nyelvű kérdésből LLM ír SQL-t, hat réteg PL/SQL-védelem mögött, mellette biztonsági labor (TOTP MFA, helyreállító kódok, Argon2, DBMS_CRYPTO, audit napló). Konténerekben fut helyben.",

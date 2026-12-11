@@ -162,6 +162,26 @@
     "problem": "How can I tell whether a model answers from my MCP server's data, without an LLM judge?"
   },
   {
+    "id": "pentest-triage",
+    "title": "pentest-triage: LLM triage for scanner output and pentest reports",
+    "summary": "Python CLI and MCP server that groups ZAP, Nuclei, Semgrep, Trivy and SARIF results with manual pentest reports and has an LLM separate real issues from noise. Evidence must quote the scan, CVSS scores are computed from the model's vector, and every result is measured against a labelled Juice Shop and DVWA lab.",
+    "tags": [
+      "Security",
+      "LLM evaluation",
+      "Python",
+      "MCP",
+      "CVSS"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/pentest-triage",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Can a model cut scanner noise without hiding real vulnerabilities, and how would I know?"
+  },
+  {
     "id": "ai-db-insights",
     "title": "AI Database Insights",
     "summary": "Oracle APEX app: plain-language questions turned into SQL by an LLM behind six layers of PL/SQL guardrails, plus a security lab (TOTP MFA, recovery codes, Argon2, DBMS_CRYPTO, audit log). Runs locally in containers.",
