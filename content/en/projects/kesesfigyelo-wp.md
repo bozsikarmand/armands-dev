@@ -1,5 +1,5 @@
 ---
-title: "kesesfigyelo-wp"
+title: "budapest-transit-delays-wp"
 type: projects
 url: /en/projects/kesesfigyelo-wp/
 ---
@@ -53,7 +53,7 @@ figures and refresh the cache. A line can be given by its short name (`1`,
 
 `./bin/demo.sh` in a clone starts WordPress with the plugin and a demo page in
 Docker; `./bin/demo.sh stop` removes it. On an existing site, upload the zip
-from the [release page](https://github.com/bozsikarmand/kesesfigyelo-wp/releases).
+from the [release page](https://github.com/bozsikarmand/budapest-transit-delays-wp/releases).
 
 ## Limits
 

@@ -1,5 +1,5 @@
 ---
-title: "kesesfigyelo-wp"
+title: "budapest-transit-delays-wp"
 type: projects
 url: /hu/projects/kesesfigyelo-wp/
 ---
@@ -55,7 +55,7 @@ vonal számait és frissítik a gyorsítótárat. A vonal megadható rövid név
 
 A klónban a `./bin/demo.sh` Dockerben elindít egy WordPresst a pluginnal és
 egy demóoldallal; a `./bin/demo.sh stop` eltávolítja. Meglévő oldalra a
-[kiadási oldalról](https://github.com/bozsikarmand/kesesfigyelo-wp/releases)
+[kiadási oldalról](https://github.com/bozsikarmand/budapest-transit-delays-wp/releases)
 letölthető zip tölthető fel.
 
 ## Korlátok

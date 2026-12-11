@@ -103,7 +103,7 @@
   },
   {
     "id": "kesesfigyelo-wp",
-    "title": "kesesfigyelo-wp: vonalpontosság WordPress-pluginként",
+    "title": "budapest-transit-delays-wp: vonalpontosság WordPress-pluginként",
     "summary": "WordPress-plugin Gutenberg-blokkokkal, shortcode-okkal és WP-CLI-parancsokkal, amelyek a Késésfigyelő nyilvános API-jából mutatják a budapesti vonalak pontosságát. Szerveroldali renderelés, az utolsó jó adatot megtartó transient-gyorsítótár, magyar fordítás; PHPUnit PHP 8.1–8.4 alatt, WordPress Coding Standards és hibátlan Plugin Check.",
     "tags": [
       "WordPress",
@@ -114,7 +114,7 @@
     ],
     "category": "software",
     "links": {
-      "repo": "https://github.com/bozsikarmand/kesesfigyelo-wp",
+      "repo": "https://github.com/bozsikarmand/budapest-transit-delays-wp",
       "live": ""
     },
     "featured": true,

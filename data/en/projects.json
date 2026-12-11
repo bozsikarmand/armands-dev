@@ -103,7 +103,7 @@
   },
   {
     "id": "kesesfigyelo-wp",
-    "title": "kesesfigyelo-wp: transit reliability as a WordPress plugin",
+    "title": "budapest-transit-delays-wp: transit reliability as a WordPress plugin",
     "summary": "WordPress plugin with Gutenberg blocks, shortcodes and WP-CLI commands that show how punctual Budapest lines are, from the public Késésfigyelő API. Server-side rendering, a transient cache that keeps the last good copy, Hungarian translation; PHPUnit on PHP 8.1–8.4, WordPress Coding Standards and a clean Plugin Check.",
     "tags": [
       "WordPress",
@@ -114,7 +114,7 @@
     ],
     "category": "software",
     "links": {
-      "repo": "https://github.com/bozsikarmand/kesesfigyelo-wp",
+      "repo": "https://github.com/bozsikarmand/budapest-transit-delays-wp",
       "live": ""
     },
     "featured": true,
