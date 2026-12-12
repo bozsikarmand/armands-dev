@@ -1,9 +1,9 @@
 ---
-title: "Késésfigyelő: accessibility case study"
+title: "Budapest Transit Delays: accessibility case study"
 type: projects
 url: /en/projects/budapest-transit-delays-a11y/
 ---
-An accessibility audit and remediation of the Késésfigyelő v2 web application
+An accessibility audit and remediation of the Budapest Transit Delays v2 web application
 (Laravel, 9 pages, Chart.js charts, a Leaflet map and an AI assistant). The
 goal is WCAG 2.2 AA on every page, in both the light and the dark theme, and
 keeping it that way with automated checks on every push.

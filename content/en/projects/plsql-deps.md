@@ -21,7 +21,7 @@ scheduler jobs reference**. plsql-deps adds both:
 | `DBA_SCHEDULER_JOBS` | job runs a subprogram |
 | APEX export | page, process or region references an object |
 
-On the [Késésfigyelő APEX edition](/en/projects/budapest-transit-delays-apex/) schema
+On the [Budapest Transit Delays APEX edition](/en/projects/budapest-transit-delays-apex/) schema
 (14 packages, 28 tables, 9 views, 9 scheduler jobs, a 12-page APEX app),
 changing one table affects 13 units; object-level dependencies alone would
 report 27.
@@ -64,7 +64,7 @@ back through local variables and assignments.
 - **Output:** text, JSON or SARIF 2.1.0, with `--fail-on` for CI gates; the
   README shows an upload to GitHub code scanning.
 
-On the Késésfigyelő schema it reports one finding: a nested batch-delete
+On the Budapest Transit Delays schema it reports one finding: a nested batch-delete
 helper whose six call sites all pass constants. The bundled demo package
 gives 10 findings: 6 high, 2 medium, 2 low.
 

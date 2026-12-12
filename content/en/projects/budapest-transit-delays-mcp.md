@@ -9,9 +9,9 @@ evaluation harness that measures how well different models use it.
 
 ## Where the data comes from
 
-The data is collected by [Késésfigyelő v3](/en/projects/budapest-transit-delays-v3/),
+The data is collected by [Budapest Transit Delays v3](/en/projects/budapest-transit-delays-v3/),
 which reads the BKK GTFS-Realtime feeds every minute and aggregates delays per
-line, hour and day. The MCP server only calls Késésfigyelő's public JSON API.
+line, hour and day. The MCP server only calls the public JSON API of Budapest Transit Delays.
 It needs no database access, no account and no key.
 
 ## Tools
@@ -75,7 +75,7 @@ recorded on 1 December 2026):
 
 15 tests run against the recorded fixtures with no network; CI runs ruff, mypy
 in strict mode and pytest. LLM calls never run in CI. The answers are only as
-good as the Késésfigyelő data: the collector had outages in late November 2026,
+good as the Budapest Transit Delays data: the collector had outages in late November 2026,
 and stop-level delays exist only from 30 November 2026.
 
 ## Credits

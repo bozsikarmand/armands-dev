@@ -1,5 +1,5 @@
 ---
-title: "Késésfigyelő v3"
+title: "Budapest Transit Delays v3"
 type: projects
 url: /en/projects/budapest-transit-delays-v3/
 ---

@@ -4,7 +4,7 @@ type: projects
 url: /en/projects/budapest-transit-delays-wp/
 ---
 A WordPress plugin that shows how punctual Budapest public transport lines
-are. It reads the public API of [Késésfigyelő v3](/en/projects/budapest-transit-delays-v3/)
+are. It reads the public API of [Budapest Transit Delays v3](/en/projects/budapest-transit-delays-v3/)
 and renders two blocks: one for a single line and one for the whole network.
 
 ![The overview block, a tram line and a bus line on a WordPress page](/assets/images/projects/budapest-transit-delays-wp.webp)
