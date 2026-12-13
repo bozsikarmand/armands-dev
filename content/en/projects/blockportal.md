@@ -5,7 +5,7 @@ url: /en/projects/blockportal/
 ---
 An Oracle APEX 26.2 portal application whose pages are built with a
 Gutenberg-style block editor inside the app: an app that demos itself. The
-code is private; its open-source counterpart is
+code is private; its PostgreSQL counterpart is
 [openportal](/en/projects/openportal/).
 
 ## How it works

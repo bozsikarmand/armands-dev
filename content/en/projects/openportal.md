@@ -3,9 +3,9 @@ title: "openportal: free, self-hosted low-code platform"
 type: projects
 url: /en/projects/openportal/
 ---
-A metadata-driven, APEX-style low-code platform on open foundations: the
+A metadata-driven, APEX-style low-code platform built on open-source components: the
 engine is PL/pgSQL in PostgreSQL 16, a thin FastAPI layer is the HTTP
-adapter, and MIT-licensed JavaScript is the editor. It is the open
+adapter, and MIT-licensed JavaScript is the editor. It is the PostgreSQL
 counterpart of [BlockPortal](/en/projects/blockportal/): the same "pages are
 rows, one engine renders them" design, without an Oracle licence. The code is
 private.

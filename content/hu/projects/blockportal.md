@@ -5,7 +5,7 @@ url: /hu/projects/blockportal/
 ---
 Oracle APEX 26.2 portálalkalmazás, amelynek oldalai az appba épített,
 Gutenberg-stílusú blokkszerkesztővel készülnek: egy app, amely önmagát
-demózza. A kód privát; nyílt forrású párja az
+demózza. A kód privát; PostgreSQL-es párja az
 [openportal](/hu/projects/openportal/).
 
 ## Hogyan működik

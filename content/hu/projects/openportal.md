@@ -3,10 +3,10 @@ title: "openportal: ingyenes, saját szerveren futó low-code platform"
 type: projects
 url: /hu/projects/openportal/
 ---
-Metaadat-vezérelt, APEX-stílusú low-code platform nyílt alapokon: a motor
+Metaadat-vezérelt, APEX-stílusú low-code platform nyílt forrású komponensekből: a motor
 PL/pgSQL PostgreSQL 16-ban, egy vékony FastAPI-réteg a HTTP-adapter, a
 szerkesztő MIT-licencű JavaScript. A [BlockPortal](/hu/projects/blockportal/)
-nyílt párja: ugyanaz az „az oldalak sorok, egy motor rendereli őket”
+PostgreSQL-es párja: ugyanaz az „az oldalak sorok, egy motor rendereli őket”
 felépítés, Oracle-licenc nélkül. A kód privát.
 
 ## A probléma
