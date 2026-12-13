@@ -245,7 +245,7 @@
   },
   {
     "id": "openportal",
-    "title": "openportal: open-source low-code platform",
+    "title": "openportal: free, self-hosted low-code platform",
     "summary": "An APEX-style, metadata-driven low-code platform on open foundations: the engine is PL/pgSQL in PostgreSQL 16, FastAPI is a thin HTTP adapter, pages are edited in the browser with a block editor. Row-Level Security per tenant, REST API, webhooks, workflows. The code is private.",
     "tags": [
       "PostgreSQL",

@@ -1,5 +1,5 @@
 ---
-title: "openportal: nyílt forrású low-code platform"
+title: "openportal: ingyenes, saját szerveren futó low-code platform"
 type: projects
 url: /hu/projects/openportal/
 ---

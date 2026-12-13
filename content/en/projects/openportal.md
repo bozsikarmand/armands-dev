@@ -1,5 +1,5 @@
 ---
-title: "openportal: open-source low-code platform"
+title: "openportal: free, self-hosted low-code platform"
 type: projects
 url: /en/projects/openportal/
 ---
