@@ -1,5 +1,5 @@
 ---
-title: "openportal: ingyenes, saját szerveren futó low-code platform"
+title: "openportal: saját szerveren futó low-code platform"
 type: projects
 url: /hu/projects/openportal/
 ---
@@ -13,8 +13,8 @@ felépítés, Oracle-licenc nélkül. A kód privát.
 
 Az Oracle APEX megmutatja, meddig vihető a „minden az adatbázisban”
 felépítés, de sokakat eltántorít a licencköltsége. Az openportal azt
-próbálja ki, megáll-e ugyanez az architektúra egy olyan stacken, amelyet
-bárki ingyen futtathat.
+próbálja ki, megáll-e ugyanez az architektúra nyílt forrású
+komponenseken, Oracle-licenc nélkül.
 
 ## Mit tud
 

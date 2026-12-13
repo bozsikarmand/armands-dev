@@ -1,5 +1,5 @@
 ---
-title: "openportal: free, self-hosted low-code platform"
+title: "openportal: self-hosted low-code platform"
 type: projects
 url: /en/projects/openportal/
 ---
@@ -14,7 +14,8 @@ private.
 
 Oracle APEX shows how far an "everything in the database" design can go, but
 its licence cost puts many people off. openportal tests whether the same
-architecture holds on a stack anyone can run for free.
+architecture holds on open-source components, without an Oracle
+licence.
 
 ## What it does
 

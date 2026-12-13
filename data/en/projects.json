@@ -245,7 +245,7 @@
   },
   {
     "id": "openportal",
-    "title": "openportal: free, self-hosted low-code platform",
+    "title": "openportal: self-hosted low-code platform",
     "summary": "An APEX-style, metadata-driven low-code platform built on open-source components: the engine is PL/pgSQL in PostgreSQL 16, FastAPI is a thin HTTP adapter, pages are edited in the browser with a block editor. Row-Level Security per tenant, REST API, webhooks, workflows. The code is private.",
     "tags": [
       "PostgreSQL",
@@ -258,7 +258,7 @@
     "links": {},
     "featured": false,
     "detail": true,
-    "problem": "Does the \"everything in the database\" design of Oracle APEX hold on a stack with no licence cost?"
+    "problem": "Does the \"everything in the database\" design of Oracle APEX hold on an open-source stack without an Oracle licence?"
   },
   {
     "id": "blockportal",

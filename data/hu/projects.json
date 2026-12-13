@@ -245,7 +245,7 @@
   },
   {
     "id": "openportal",
-    "title": "openportal: ingyenes, saját szerveren futó low-code platform",
+    "title": "openportal: saját szerveren futó low-code platform",
     "summary": "APEX-stílusú, metaadat-vezérelt low-code platform nyílt forrású komponensekből: a motor PL/pgSQL PostgreSQL 16-ban, a FastAPI csak vékony HTTP-adapter, az oldalak a böngészőben, blokkszerkesztővel alakíthatók. Bérlőnkénti Row-Level Security, REST API, webhookok, workflow-k. A kód privát.",
     "tags": [
       "PostgreSQL",
@@ -258,7 +258,7 @@
     "links": {},
     "featured": false,
     "detail": true,
-    "problem": "Megáll-e az Oracle APEX „minden az adatbázisban” felépítése egy licencköltség nélküli stacken?"
+    "problem": "Megáll-e az Oracle APEX „minden az adatbázisban” felépítése egy Oracle-licenc nélküli, nyílt forrású stacken?"
   },
   {
     "id": "blockportal",
