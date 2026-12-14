@@ -211,7 +211,7 @@ body.page-portfolio {
   font-family: 'Montserrat', sans-serif;
 }
 /* Home intro: the reset above sets line-height 1 on body, which cramped the paragraph */
-.biography p { line-height: 1.6; }
+.biography p, .contact p, .not-found p { line-height: 1.6; }
 /* Card titles and the intro line inherited the same line-height 1 */
 .project-card__title { line-height: 1.3; }
 .introduction h1 { line-height: 1.35 !important; }
