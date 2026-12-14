@@ -210,6 +210,13 @@ body.page-portfolio {
   color: var(--text);
   font-family: 'Montserrat', sans-serif;
 }
+/* Home intro: the reset above sets line-height 1 on body, which cramped the paragraph */
+.biography p { line-height: 1.6; }
+/* Card titles and the intro line inherited the same line-height 1 */
+.project-card__title { line-height: 1.3; }
+.introduction h1 { line-height: 1.35 !important; }
+/* Mobile: the intro line ran under the fixed menu button (top right) */
+@media (max-width: 600px) { .introduction h1 { padding-right: 56px; } }
 
 body.page-landing {
   background-color: var(--bg);
@@ -835,6 +842,13 @@ html, body { overflow-x: clip; }
 .project-detail__back a:hover { color: var(--accent); }
 .project-detail__title { font-size: 2rem; font-weight: 700; line-height: 1.2; margin: 0; color: var(--text); }
 .project-detail .project-card__tags { margin-top: 0.8rem; }
+/* Mobile: the title and the category badge do not fit side by side (the title
+   was squeezed to half width, and long Hungarian titles pushed the badge off
+   screen), so the badge goes above the title */
+@media (max-width: 600px) {
+  .project-detail .project-card__head { flex-direction: column-reverse; align-items: flex-start; gap: 0.6rem; }
+  .project-detail__title { font-size: 1.6rem; }
+}
 .project-detail__body { color: var(--text); font-size: 1.0625rem; line-height: 1.7; margin: 1.2rem 0 1.8rem; max-width: 46rem; }
 /* Markdown body: the reset above strips every element's own typography */
 .project-detail__body p { color: var(--text); margin: 0 0 1rem; }
@@ -883,6 +897,14 @@ html, body { overflow-x: clip; }
 }
 .ecosystem-showcase__item--laptop { flex: 1 1 420px; max-width: 560px; }
 .ecosystem-showcase__item--phone { flex: 0 1 220px; }
+/* Mobile: let the laptop item shrink to the column (min-width) and keep each
+   preview at its screenshot's aspect ratio instead of a 70vh box that crops it */
+@media (max-width: 600px) {
+  .ecosystem-showcase__item { min-width: 0; width: 100%; }
+  .ecosystem-showcase__item--laptop .dmk-viewport { height: auto; aspect-ratio: 16 / 10; }
+  .ecosystem-showcase__item--phone { flex-basis: auto; }
+  .ecosystem-showcase__item--phone .dmk-viewport { width: 70%; height: auto; aspect-ratio: 390 / 844; }
+}
 .ecosystem-showcase__label {
   font-size: 0.8rem; letter-spacing: 0.08em; color: var(--muted);
 }
@@ -918,6 +940,7 @@ html, body { overflow-x: clip; }
   cursor: pointer; opacity: 0.92; transition: opacity 0.15s ease, border-color 0.15s ease;
 }
 .dmk-load:hover, .dmk-load:focus-visible { opacity: 1; border-color: var(--accent); }
+.dmk-load { white-space: nowrap; }
 .dmk-load__icon { font-size: 0.7rem; color: var(--accent); }
 .dmk-load.is-loading { opacity: 0.6; pointer-events: none; }
 .dmk-stage.canvas-ready .dmk-load { display: none; }
