@@ -21,7 +21,7 @@
     {{ range .tags }}<li class="au-tag">{{ . }}</li>{{ end }}
   </ul>
   <div class="project-card__links">
-    {{ with .links.repo }}<a href="{{ . }}" target="_blank" rel="noopener">{{ partial "icon.html" "gitlab-full" }} {{ i18n "ui.repo" }}</a>{{ end }}
+    {{ with .links.repo }}<a href="{{ . }}" target="_blank" rel="noopener">{{ partial "icon.html" (cond (strings.Contains . "github.com") "github" "gitlab-full") }} {{ i18n "ui.repo" }}</a>{{ end }}
     {{ with .links.live }}<a href="{{ . }}" target="_blank" rel="noopener">{{ partial "icon.html" "open-new-window" }} {{ i18n "ui.live" }}</a>{{ end }}
     {{ if $detail }}<a href="{{ relLangURL (printf "/projects/%s/" .id) }}">{{ partial "icon.html" "info-circle" }} {{ i18n "ui.details" }}</a>{{ end }}
   </div>

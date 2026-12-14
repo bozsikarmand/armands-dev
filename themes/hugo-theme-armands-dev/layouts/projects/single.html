@@ -14,7 +14,7 @@
   </div>
   {{ with $project.tags }}
   <ul class="project-card__tags">
-    {{ range . }}<li>{{ . }}</li>{{ end }}
+    {{ range . }}<li class="au-tag">{{ . }}</li>{{ end }}
   </ul>
   {{ end }}
   <div class="project-detail__body">
@@ -45,7 +45,7 @@
   <script src="{{ "assets/scripts/mockup-loader.js" | relURL }}" defer></script>
   {{ end }}
   <div class="project-card__links">
-    {{ with $project.links.repo }}<a href="{{ . }}" target="_blank" rel="noopener">{{ partial "icon.html" "gitlab-full" }} {{ i18n "ui.repo" }}</a>{{ end }}
+    {{ with $project.links.repo }}<a href="{{ . }}" target="_blank" rel="noopener">{{ partial "icon.html" (cond (strings.Contains . "github.com") "github" "gitlab-full") }} {{ i18n "ui.repo" }}</a>{{ end }}
     {{ with $project.links.live }}<a href="{{ . }}" target="_blank" rel="noopener">{{ partial "icon.html" "open-new-window" }} {{ i18n "ui.live" }}</a>{{ end }}
   </div>
 </article>
