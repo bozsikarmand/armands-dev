@@ -50,3 +50,6 @@ over the live data.
 The Laravel version of the same project is the subject of the
 [accessibility case study](/en/projects/budapest-transit-delays-a11y/); the Cloudflare
 version is [Budapest Transit Delays v3](/en/projects/budapest-transit-delays-v3/).
+
+How changes to this app are released and tested, from git to an empty
+database, is shown in [SQLcl Projects and CI/CD](/en/projects/budapest-transit-delays-sqlcl/).

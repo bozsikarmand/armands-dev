@@ -62,6 +62,27 @@
     "problem": "Futhat-e egy percenkénti adatpipeline alkalmazásszerver nélkül, csak az adatbázisban?"
   },
   {
+    "id": "budapest-transit-delays-sqlcl",
+    "title": "Késésfigyelő: SQLcl Projects és CI/CD",
+    "summary": "Az Oracle APEX-változat SQLcl-projektként: a séma és az APEX-app forrásként él gitben, a kiadások feature-ágakból készülnek Liquibase-zel, a CI pedig minden commitot üres Oracle-adatbázisra telepít, lefuttatja a PL/SQL-teszteket, frissít az előző kiadásról, és drift esetén hibát jelez. Opcionális heti PDF-riport APEX Office Printtel.",
+    "tags": [
+      "SQLcl",
+      "Liquibase",
+      "Oracle APEX",
+      "PL/SQL",
+      "GitHub Actions",
+      "APEX Office Print"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://github.com/bozsikarmand/budapest-transit-delays-sqlcl",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Hogyan jut el egy APEX-app a fejlesztői sémából élesbe gitben, átnézett kiadásokon és üres adatbázison futó automatikus bizonyításon keresztül?"
+  },
+  {
     "id": "budapest-transit-delays-aspnet",
     "title": "Késésfigyelő: ASP.NET Core-változat",
     "summary": "A Laravel-es késésfigyelő teljes értékű portja .NET 11-re: percenkénti GTFS-RT gyűjtő worker szolgáltatásban, Blazor statikus SSR oldalak, PostgreSQL Dapperrel és halmazalapú SQL-lel, Web Push, valamint 98 teszt valódi PostgreSQL ellen, Testcontainersszel.",

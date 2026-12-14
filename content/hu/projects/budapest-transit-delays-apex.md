@@ -50,3 +50,6 @@ naptár, adatminőség és mások), és egy AI-asszisztens válaszol az élő ad
 Ugyanennek a projektnek a Laravel-változata az
 [akadálymentességi esettanulmány](/hu/projects/budapest-transit-delays-a11y/) tárgya; a
 Cloudflare-változat a [Késésfigyelő v3](/hu/projects/budapest-transit-delays-v3/).
+
+Az app változtatásainak kiadását és tesztelését a gittől az üres adatbázisig
+az [SQLcl Projects és CI/CD](/hu/projects/budapest-transit-delays-sqlcl/) oldal mutatja be.

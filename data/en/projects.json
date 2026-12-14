@@ -62,6 +62,27 @@
     "problem": "Can a minute-level data pipeline run with no application server at all, only the database?"
   },
   {
+    "id": "budapest-transit-delays-sqlcl",
+    "title": "Budapest Transit Delays: SQLcl Projects and CI/CD",
+    "summary": "The Oracle APEX edition managed as a SQLcl project: schema and APEX app as source in git, Liquibase releases from feature branches, and CI that deploys every commit to an empty Oracle database, runs the PL/SQL tests, upgrades from the previous release and fails on drift. Optional weekly PDF report via APEX Office Print.",
+    "tags": [
+      "SQLcl",
+      "Liquibase",
+      "Oracle APEX",
+      "PL/SQL",
+      "GitHub Actions",
+      "APEX Office Print"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://github.com/bozsikarmand/budapest-transit-delays-sqlcl",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "How does an APEX app get from a developer's schema to production through git, reviewed releases and an automatic proof on an empty database?"
+  },
+  {
     "id": "budapest-transit-delays-aspnet",
     "title": "Budapest Transit Delays: ASP.NET Core edition",
     "summary": "Full-parity port of the Laravel transit delay tracker to .NET 11: a per-minute GTFS-RT collector in a worker service, Blazor static SSR pages, PostgreSQL with Dapper and set-based SQL, Web Push, and 98 tests against a real PostgreSQL via Testcontainers.",
