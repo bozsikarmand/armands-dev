@@ -1,17 +1,27 @@
 {{- $name := cond (eq site.Language.Lang "hu") "Bozsik Armand Viktor" "Armand Viktor Bozsik" -}}
+{{- /* Projektoldalak: saját cím és a data/<lang>/projects.json összefoglalója a megosztási előnézethez */ -}}
+{{- $desc := .Description -}}
+{{- if and (not $desc) .File -}}
+  {{- $id := .File.ContentBaseName -}}
+  {{- range index hugo.Data site.Language.Lang "projects" -}}
+    {{- if eq .id $id }}{{ $desc = .summary }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- $desc = $desc | default site.Params.description -}}
+{{- $ogTitle := cond .IsHome $name (printf "%s · %s" .Title $name) -}}
 <meta charset="UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
 <title>{{ .Title }}</title>
-<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}"/>
+<meta name="description" content="{{ $desc }}"/>
 <meta name="robots" content="index, follow"/>
 <meta name="referrer" content="always"/>
 <meta name="theme-color" content="#000000"/>
-<meta property="og:title" content="{{ $name }}"/>
-<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}"/>
+<meta property="og:title" content="{{ $ogTitle }}"/>
+<meta property="og:description" content="{{ $desc }}"/>
 <meta property="og:url" content="{{ .Permalink }}"/>
 {{ partial "armands-ui/og.html" (dict "page" . "name" $name "line" (cond .IsHome (i18n "ui.tagline") .Title)) }}
-<meta name="twitter:title" content="{{ $name }}">
-<meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}"/>
+<meta name="twitter:title" content="{{ $ogTitle }}">
+<meta name="twitter:description" content="{{ $desc }}"/>
 <meta name="twitter:site" content="@bozsikarmand">
 <meta name="twitter:creator" content="@bozsikarmand">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
