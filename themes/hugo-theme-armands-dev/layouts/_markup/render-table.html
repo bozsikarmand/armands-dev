@@ -1,0 +1,28 @@
+{{- /* Markdown tables: each body cell carries its column header in data-label,
+       so on narrow screens CSS can show every row as a card (label: value).
+       The ARIA roles keep table semantics when the CSS changes display. */ -}}
+{{- $labels := slice -}}
+{{- with index .THead 0 -}}
+  {{- range . }}{{ $labels = $labels | append (.Text | plainify | htmlUnescape) }}{{ end -}}
+{{- end -}}
+<table class="md-table" role="table"
+  {{- range $k, $v := .Attributes }}{{ if $v }}{{ printf " %s=%q" $k $v | safeHTMLAttr }}{{ end }}{{ end }}>
+  <thead role="rowgroup">
+    {{- range .THead }}
+    <tr role="row">
+      {{- range . }}
+      <th role="columnheader" scope="col"{{ with .Alignment }}{{ printf " style=%q" (printf "text-align: %s" .) | safeHTMLAttr }}{{ end }}>{{ .Text }}</th>
+      {{- end }}
+    </tr>
+    {{- end }}
+  </thead>
+  <tbody role="rowgroup">
+    {{- range .TBody }}
+    <tr role="row">
+      {{- range $i, $c := . }}
+      <td role="cell" data-label="{{ index $labels $i }}"{{ with $c.Alignment }}{{ printf " style=%q" (printf "text-align: %s" .) | safeHTMLAttr }}{{ end }}>{{ $c.Text }}</td>
+      {{- end }}
+    </tr>
+    {{- end }}
+  </tbody>
+</table>

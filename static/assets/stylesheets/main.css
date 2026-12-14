@@ -869,6 +869,31 @@ html, body { overflow-x: clip; }
 .project-detail__body table { width: 100%; border-collapse: collapse; margin: 0 0 1.2rem; font-size: 0.95rem; line-height: 1.5; display: block; overflow-x: auto; }
 .project-detail__body th, .project-detail__body td { text-align: left; vertical-align: top; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); }
 .project-detail__body th { font-weight: 700; color: var(--text); border-bottom-width: 2px; white-space: nowrap; }
+/* Mobile: Markdown tables (render-table.html) turn into one card per row,
+   each cell prefixed with its column header from data-label */
+@media (max-width: 600px) {
+  .project-detail__body table.md-table { display: block; overflow-x: visible; border: 0; }
+  .project-detail__body table.md-table thead {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+  .project-detail__body table.md-table tbody { display: block; }
+  .project-detail__body table.md-table tr {
+    display: block; margin: 0 0 0.9rem; padding: 0.55rem 0.85rem;
+    border: 1px solid var(--border); border-radius: var(--au-radius, 8px);
+  }
+  .project-detail__body table.md-table td {
+    display: flow-root; padding: 0.35rem 0 0.35rem 8.5rem;
+    border-bottom: 1px solid var(--border); text-align: left !important; overflow-wrap: anywhere;
+  }
+  .project-detail__body table.md-table td:last-child { border-bottom: 0; }
+  .project-detail__body table.md-table td::before {
+    content: attr(data-label); float: left; width: 7.75rem; margin-left: -8.5rem;
+    font-weight: 700; color: var(--muted); overflow-wrap: anywhere;
+  }
+  .project-detail__body table.md-table td[data-label=""] { padding-left: 0; font-weight: 700; color: var(--text); }
+  .project-detail__body table.md-table td[data-label=""]::before { content: none; }
+  .project-detail__body table.md-table td:empty { display: none; }
+}
 .project-detail__body blockquote { border-left: 3px solid var(--accent); padding-left: 1rem; margin: 0 0 1rem; color: var(--muted); }
 .project-detail__body img { max-width: 100%; height: auto; border-radius: var(--au-radius, 8px); }
 .project-detail .project-card__links { border-top: 1px solid var(--border); padding-top: 1.2rem; }
