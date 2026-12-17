@@ -64,6 +64,6 @@ A repót Claude Code-dal építettem. Az ágens futtatta a SQLcl-t, írta a
 changeseteket és a CI-t, és hibázott is; ezeket az ellenőrzések még pusholás
 előtt elkapták. Ilyen volt egy kommentsor, amelyet a Liquibase
 changeset-fejlécnek olvasott, az időzóna-csúszás, és a kézzel írt APEXLang,
-amely minden friss telepítésnél driftelt. Az ágens csak helyi környezetben
+amely minden friss telepítésnél eltért a forrástól. Az ágens csak helyi környezetben
 dolgozik, kiadás csak sikeres ellenőrzés után kap taget, és minden push előtt
 ember nézi át a változást. A repó minden tanulságot dokumentál.

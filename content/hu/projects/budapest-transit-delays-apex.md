@@ -30,7 +30,7 @@ naptár, adatminőség és mások), és egy AI-asszisztens válaszol az élő ad
 - **Deduplikáció** feed-szinten (egyedi kulcs, ellenőrzés letöltés előtt) és
   feldolgozási szinten, így ugyanaz az adat kétszer nem tölthető be.
 - **Hibatűrés**: egy kiesett lekérdezés sosem állítja le a gyűjtőt; minden
-  hívás naplózva van, a lyukak kimutathatók, és egy őrfolyamat szükség esetén
+  hívás naplózva van, a lyukak kimutathatók, és egy felügyeleti folyamat szükség esetén
   újraindítja a gyűjtést.
 - **Retenció**: a nyers adat órákig, az aggregátumok véglegesen maradnak meg,
   így a 20 GB-os Always Free keret hónapokra elég.

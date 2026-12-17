@@ -42,9 +42,9 @@ KV naponta csak 1000 írást enged.
 ## Egy BKK-sajátosság, amit senki nem dokumentál
 
 A BKK **nem tölti ki** a GTFS-RT `delay` mezőt, és az STU-k mindössze
-~14%-ához küld menetrendi horgonyt a realcity kiterjesztésben (1006-os
+~14%-ához küld menetrend szerinti időpontot a realcity kiterjesztésben (1006-os
 mező). A késés ezért: *becsült indulás − menetrendi indulás*, ahol a
-trip-horgonyt a statikus GTFS-hez igazítva oldja fel a resolver; offline
+hiányzó menetrend szerinti időpontot a statikus GTFS-ből pótolja a feloldó lépés; offline
 teszten 99,8%-os feloldással.
 
 ## Go-port

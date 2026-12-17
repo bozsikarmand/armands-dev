@@ -35,7 +35,7 @@ vonalankénti statisztikát és a letöltési naplót egy tranzakcióban írja.
 
 ## Tesztek
 
-- **Paritás a Workerrel:** egy szkript ugyanazokon a feedeken futtatja a
+- **Egyezés a Workerrel:** egy szkript ugyanazokon a feedeken futtatja a
   TypeScript-dekódert, -aggregátort és -feloldót; a Go-kimenet egy teljes
   budapesti pillanatképen egyezik velük (4,9 MB, 251 vonal, 2980 menetrendből
   feloldott járat).
