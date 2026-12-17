@@ -59,6 +59,9 @@ A Docker-image 27 MB (distroless, nem root felhasználóval fut).
 Egy folyamat és egy SQLite-fájl. Újraindítás után a folyamatban lévő óra az
 azóta látott percekből épül újra.
 
+Ugyanezen adatok átalakítását az európai NeTEx- és SIRI-szabványokra a
+[GTFS-ből NeTEx és SIRI](/hu/projects/budapest-transit-delays-siri-netex/) oldal mutatja be.
+
 ## Köszönet
 
 Claude Code-dal készült. A portot én terveztem, és minden változtatást

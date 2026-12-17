@@ -56,6 +56,9 @@ The Docker image is 27 MB (distroless, non-root).
 One process and one SQLite file. After a restart, the running hour is rebuilt
 from the minutes seen since.
 
+The same feeds, converted to the European NeTEx and SIRI standards, are shown in
+[GTFS to NeTEx and SIRI](/en/projects/budapest-transit-delays-siri-netex/).
+
 ## Credits
 
 Built with Claude Code. I designed the port and reviewed every change.

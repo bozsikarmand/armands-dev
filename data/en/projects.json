@@ -185,6 +185,26 @@
     "problem": "What does the Worker collector look like without the free tier's limits, and does it still give the same numbers?"
   },
   {
+    "id": "budapest-transit-delays-siri-netex",
+    "title": "Budapest Transit Delays: GTFS to NeTEx and SIRI",
+    "summary": "Python tool that converts the Budapest GTFS and GTFS Realtime feeds to the European standards: the timetable to NeTEx, trip updates to SIRI ET and alerts to SIRI SX. Every output is validated against the official XSDs, and the tool was run on the full Budapest feeds.",
+    "tags": [
+      "Python",
+      "NeTEx",
+      "SIRI",
+      "GTFS-RT",
+      "XML Schema"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://github.com/bozsikarmand/budapest-transit-delays-siri-netex",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "How do GTFS feeds map to the NeTEx and SIRI standards that EU rules name, and does the result pass the official schemas on real data?"
+  },
+  {
     "id": "mcp-grounded-evals",
     "title": "mcp-grounded-evals: grounded evals for MCP servers",
     "summary": "Python package and CLI that tests how well an LLM uses an MCP server: tool choice, arguments and facts are checked against recorded data, with groundedness, refusal, \"not found\" and language checks. Works with any OpenAI-compatible endpoint; published on PyPI.",

@@ -185,6 +185,26 @@
     "problem": "Hogyan néz ki a Worker-gyűjtő az ingyenes csomag korlátai nélkül, és ugyanazokat a számokat adja-e?"
   },
   {
+    "id": "budapest-transit-delays-siri-netex",
+    "title": "Késésfigyelő: GTFS-ből NeTEx és SIRI",
+    "summary": "Python-eszköz, amely a budapesti GTFS- és GTFS Realtime-adatokat az európai szabványokra alakítja: a menetrendet NeTEx-re, a járatfrissítéseket SIRI ET-re, a riasztásokat SIRI SX-re. Minden kimenetet a hivatalos XSD-k ellenőriznek, és az eszköz a teljes budapesti adaton is lefutott.",
+    "tags": [
+      "Python",
+      "NeTEx",
+      "SIRI",
+      "GTFS-RT",
+      "XML Schema"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://github.com/bozsikarmand/budapest-transit-delays-siri-netex",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Hogyan feleltethetők meg a GTFS-adatok az uniós szabályokban megnevezett NeTEx- és SIRI-szabványoknak, és átmegy-e az eredmény a hivatalos sémákon valós adattal?"
+  },
+  {
     "id": "mcp-grounded-evals",
     "title": "mcp-grounded-evals: adatra épülő kiértékelés MCP-szerverekhez",
     "summary": "Python-csomag és parancssori eszköz, amely azt méri, mennyire jól használ egy LLM egy MCP-szervert: az eszközválasztást, az argumentumokat és a tényeket rögzített adatokhoz méri, megalapozottság-, elutasítás-, „nem található”- és nyelvellenőrzéssel. Bármely OpenAI-kompatibilis végponttal működik; a PyPI-n elérhető.",
