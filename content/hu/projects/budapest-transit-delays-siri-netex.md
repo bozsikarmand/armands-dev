@@ -11,8 +11,11 @@ XSD-k ellenőriznek.
 
 ## Miért
 
-Az EU MMTIS-rendelete a nemzeti hozzáférési pontokon közzétett menetrendi
-adatokhoz a NeTEx-et, a valós idejű adatokhoz a SIRI-t nevezi meg. Sok
+Az EU MMTIS-rendelete (2017/1926, a 2024/490-es módosítással) a nemzeti
+hozzáférési pontokon közzétett menetrendi adatokhoz a NeTEx-et, a valós idejű
+adatokhoz a SIRI-t nevezi meg. Más formátum akkor fogadható el, ha
+bizonyíthatóan teljesen kompatibilis és átjárható velük, például automatikus
+konverterrel és validátorral. Sok
 szolgáltató, köztük a BKK, GTFS-t és GTFS Realtime-ot közöl. Az eszköz valós
 adaton mutatja meg a kettő megfeleltetését, minden döntést leírva.
 

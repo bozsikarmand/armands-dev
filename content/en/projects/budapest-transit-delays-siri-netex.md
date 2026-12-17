@@ -10,8 +10,11 @@ Situation Exchange (SX). Every output is validated against the official XSDs.
 
 ## Why
 
-The EU's MMTIS regulation names NeTEx for timetable data and SIRI for realtime
-data on the national access points. Many operators, BKK among them, publish
+The EU's MMTIS regulation (2017/1926, as amended by 2024/490) names NeTEx for
+timetable data and SIRI for realtime data on the national access points.
+Another format is accepted if it can be proven fully compatible and
+interoperable with them, for example through automatic converters and
+validators. Many operators, BKK among them, publish
 GTFS and GTFS Realtime. The tool shows the mapping between the two on real
 data, with each decision written down.
 
