@@ -68,6 +68,10 @@ On the Budapest Transit Delays schema it reports one finding: a nested batch-del
 helper whose six call sites all pass constants. The bundled demo package
 gives 10 findings: 6 high, 2 medium, 2 low.
 
+I measured `sqli` against eight open-source PL/SQL codebases with blind-labelled
+ground truth; the write-up and the four fixes it produced are in
+[Measuring the `sqli` checker](/en/projects/plsql-deps-sqli-measurement/).
+
 ## Limits
 
 `sqli` is a static check with a small PL/SQL reader, not a full parser or a

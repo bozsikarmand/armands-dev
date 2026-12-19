@@ -71,6 +71,10 @@ A Késésfigyelő sémáján egy találatot ad: egy beágyazott, kötegelt törl
 segédeljárást, amelynek mind a hat hívási helye konstanst ad át. A mellékelt
 demócsomag 10 találatot ad: 6 magas, 2 közepes, 2 alacsony.
 
+A `sqli`-t nyolc nyílt PL/SQL-kódbázison mértem, vakon címkézett alapigazsággal; a
+leírás és a belőle született négy javítás itt:
+[A `sqli` ellenőrző mérése](/hu/projects/plsql-deps-sqli-measurement/).
+
 ## Korlátok
 
 Az `sqli` statikus ellenőrzés egy kis PL/SQL-olvasóval, nem teljes parser és
