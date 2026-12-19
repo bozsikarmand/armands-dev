@@ -375,6 +375,27 @@
     "problem": "What breaks in a PL/SQL schema and its APEX application if I change this?"
   },
   {
+    "id": "plsql-deps-sqli-measurement",
+    "title": "plsql-deps: SQL-injection checker measurement",
+    "summary": "A blind-labelled measurement of the plsql-deps sqli checker across eight open-source PL/SQL codebases (212 hand-labelled sinks), and the four fixes it produced: recall kept at 100%, high-prediction precision raised from 74% to 87%.",
+    "tags": [
+      "Oracle",
+      "PL/SQL",
+      "SQL injection",
+      "Static analysis",
+      "Measurement",
+      "Security"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/plsql-deps",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "How often is a PL/SQL SQL-injection checker actually right?"
+  },
+  {
     "id": "wispr-assist",
     "title": "wispr-assist: wake word for Wispr Flow on Linux",
     "summary": "Hands-free dictation on Linux: an offline wake word (openWakeWord) starts Wispr Flow through a virtual uinput keyboard, silence detection stops it, and the text is submitted with Enter in the focused target app. Works on Wayland; runs as a systemd user service.",

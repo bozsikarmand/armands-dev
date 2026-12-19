@@ -375,6 +375,27 @@
     "problem": "Mi romlik el egy PL/SQL-sémában és a ráépülő APEX-alkalmazásban, ha ezt megváltoztatom?"
   },
   {
+    "id": "plsql-deps-sqli-measurement",
+    "title": "plsql-deps: SQL-injection-ellenőrző mérése",
+    "summary": "A plsql-deps sqli ellenőrzőjének vak címkézésű mérése nyolc nyílt PL/SQL-kódbázison (212 kézzel címkézett hely), és a belőle született négy javítás: a recall végig 100%, a high-predikciók precizitása 74%-ról 87%-ra nőtt.",
+    "tags": [
+      "Oracle",
+      "PL/SQL",
+      "SQL injection",
+      "Statikus elemzés",
+      "Mérés",
+      "Biztonság"
+    ],
+    "category": "software",
+    "links": {
+      "repo": "https://gitlab.com/bozsikarmand/plsql-deps",
+      "live": ""
+    },
+    "featured": true,
+    "detail": true,
+    "problem": "Milyen gyakran van igaza egy PL/SQL SQL-injection-ellenőrzőnek?"
+  },
+  {
     "id": "wispr-assist",
     "title": "wispr-assist: ébresztőszó a Wispr Flow-hoz Linuxon",
     "summary": "Kéz nélküli diktálás Linuxon: offline ébresztőszó (openWakeWord) indítja a Wispr Flow-t egy virtuális uinput billentyűzeten át, csend-érzékelés állítja le, és a szöveget Enterrel elküldi a fókuszban lévő célappban. Waylanden is működik; systemd felhasználói szolgáltatásként fut.",
